@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الصدق وآفات الكذب</title>
+<style>[hidden]{display:none!important}html,body{margin:0}</style>
+</head>
+<body>
+
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Readex+Pro:wght@300..700&display=swap">
+<style>
+:root{
+  --bg:#0B1424; --card:#15233B; --ink:#EEF3FA; --muted2:#9FB0CC; --line:#26385A;
+  --at:#FFB454; --on:#0B1220;
+  --c1:#22C7D6; --c2:#FF9F1C; --c3:#FF5A4F; --c4:#4C8DFF; --c5:#2FD27A;
+  --skin:#F2C9A0; --cloth:#EDEFF7; --thobe:#F6F7FB; color-scheme:dark;
+  --f-text:'Readex Pro','Segoe UI',Tahoma,sans-serif;
+  --f-hadith:'Amiri','Traditional Arabic','Times New Roman',serif;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#EEF2F8; --card:#FFFFFF; --ink:#0F1B33; --muted2:#51607E; --line:#D3DCEB;
+    --at:#B54708; --on:#FFFFFF;
+    --c1:#0E8FA0; --c2:#F08300; --c3:#D92D20; --c4:#1F5FD6; --c5:#16A34A;
+    --cloth:#FFFFFF; --thobe:#FBFCFE; color-scheme:light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#EEF2F8; --card:#FFFFFF; --ink:#0F1B33; --muted2:#51607E; --line:#D3DCEB;
+  --at:#B54708; --on:#FFFFFF;
+  --c1:#0E8FA0; --c2:#F08300; --c3:#D92D20; --c4:#1F5FD6; --c5:#16A34A;
+  --cloth:#FFFFFF; --thobe:#FBFCFE; color-scheme:light;
+}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-text);font-size:clamp(17px,1.75vw,28px);line-height:1.7;direction:rtl;text-align:right;overflow:hidden;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bgfx i{position:absolute;border-radius:50%;opacity:.10;animation:fl 9s ease-in-out infinite}
+.bgfx i:nth-child(1){width:26rem;height:26rem;background:var(--c2);top:-9rem;left:-8rem}
+.bgfx i:nth-child(2){width:20rem;height:20rem;background:var(--c1);bottom:-7rem;right:-6rem;animation-delay:-3s}
+.bgfx i:nth-child(3){width:12rem;height:12rem;background:var(--c3);top:45%;left:38%;animation-delay:-6s;opacity:.09}
+.prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:5px;background:var(--line);z-index:9}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--c4),var(--c1),var(--c2));transition:width .4s ease}
+
+.stage{position:relative;height:100%;z-index:1}
+.slide{position:absolute;inset:0;display:none;overflow-y:auto;padding-block:1.4rem 5.2rem}
+.slide.cur{display:block}
+.in{max-width:70rem;margin:0 auto;min-height:100%;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:2.2rem;align-items:center}
+.col{display:flex;flex-direction:column;gap:1.05em;min-width:0}
+.art{width:100%;max-width:27rem;height:auto;justify-self:center}
+.eyebrow{margin:0;color:var(--at);font-size:.62em;font-weight:600;display:flex;align-items:center;gap:.7em}
+.eyebrow::before{content:"";width:2.4em;height:4px;border-radius:4px;background:var(--a,var(--c2));display:block}
+h1,h2,h3{margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:2.9em;line-height:1.3}
+h2{font-size:1.85em;line-height:1.35}
+h3{font-size:1em;line-height:1.5;color:var(--at)}
+p{margin:0}
+.lead{font-size:1.4em;line-height:1.65;font-weight:500}
+.q-big{font-size:2.2em;font-weight:700;color:var(--at);line-height:1.35}
+.muted{color:var(--muted2)}
+.small{font-size:.72em}
+.lb{color:var(--at);font-weight:700}
+.hd{background:color-mix(in srgb,var(--a,var(--c1)) 14%,var(--card));padding:.7em 1.2em;border-radius:1em;display:flex;flex-direction:column;gap:.45em;border:2px solid color-mix(in srgb,var(--a,var(--c1)) 40%,transparent)}
+.hd.bad{--a:var(--c3)}
+.hd.who{--a:var(--c4)}
+.hd .tx{font-family:var(--f-hadith);font-size:1.22em;line-height:1.85}
+.hd .src{font-size:.58em;color:var(--muted2);line-height:1.5}
+.ex{padding-top:.7em;border-top:2px dashed var(--line);font-size:.85em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+.two .tx{font-size:1.1em}
+.chain-l{font-weight:700;font-size:.9em}
+.flow{display:grid;grid-template-columns:1fr;gap:.7em}
+.st{background:var(--card);border-radius:1em;padding:.7em 1em;display:flex;flex-direction:column;gap:.1em;font-size:.82em;border-right:6px solid var(--c1)}
+.st b{color:var(--at);font-size:.8em}
+.st.end{border-right-color:var(--c3)}
+.tl{display:grid;grid-template-columns:1fr;gap:.6em}
+.sc{background:var(--card);border-radius:1em;padding:.55em 1em;font-size:.78em;border-right:6px solid var(--c4)}
+.sc b{display:block;color:var(--at);font-size:.82em}
+.sc.fall{border-right-color:var(--c3)}
+.sc.good{border-right-color:var(--c5)}
+.tf{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.5em 0;border-bottom:2px dashed var(--line)}
+.tf>span:first-child{font-size:1.05em}
+.tag{font-weight:700;font-size:.8em;padding:.1em 1em;border-radius:2em;white-space:nowrap;color:var(--on)}
+.tag.ok{background:var(--c5)}
+.tag.no{background:var(--c3)}
+.qa{display:flex;flex-direction:column;gap:.2em;padding:.5em 0;border-bottom:2px dashed var(--line)}
+.qa .a{color:var(--at);font-size:.9em;font-weight:500}
+.sum{display:flex;align-items:center;gap:.9em;padding:.5em .9em;border-radius:1em;background:var(--card);font-size:1.2em;font-weight:500}
+.sum i{font-style:normal;display:grid;place-items:center;min-width:1.8em;height:1.8em;border-radius:50%;background:var(--c2);color:#0B1220;font-weight:700}
+.slogan{font-weight:700;font-size:2.15em;line-height:1.4;color:var(--at)}
+.rule{width:4em;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--c4),var(--c1),var(--c2))}
+
+.r{opacity:0;visibility:hidden;transform:translateY(.45em);transition:opacity .45s ease,transform .45s ease,visibility 0s linear .45s}
+.r.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+
+/* art */
+.art text{font-family:var(--f-text);font-weight:600}
+.art .fl,.art .pl,.art .sp,.art .bn,.art .pop,.art .gr,.art .sw{transform-box:fill-box;transform-origin:center}
+.fl{animation:fl 3.2s ease-in-out infinite}
+.pl{animation:pl 2.2s ease-in-out infinite}
+.sp{animation:sp 30s linear infinite}
+.bn{animation:bn 1.6s ease-in-out infinite}
+.sw{animation:sw 2.6s ease-in-out infinite}
+.pop{animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+.gr{transform-origin:50% 100%!important;animation:grow .9s ease-out both}
+.dash{stroke-dasharray:14 14;animation:dash 1.4s linear infinite}
+.draw{stroke-dasharray:90;stroke-dashoffset:90;animation:draw .9s ease-out .5s forwards}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes pl{0%,100%{transform:scale(1)}50%{transform:scale(1.09)}}
+@keyframes sp{to{transform:rotate(360deg)}}
+@keyframes bn{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
+@keyframes sw{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes dash{to{stroke-dashoffset:-28}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes bub{0%,100%{opacity:.25}50%{opacity:1}}
+
+
+/* characters */
+.ch>g>g{transform-box:fill-box}
+.br{transform-box:fill-box;transform-origin:50% 100%;animation:br 3.6s ease-in-out infinite}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5.5s infinite}
+@keyframes br{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.014)}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+/* interactive */
+.tap{font:inherit;color:var(--ink);background:var(--card);border:3px solid var(--line);border-radius:1rem;min-height:3.2rem;padding:.55rem 1.3rem;cursor:pointer;font-weight:600;font-size:.92em;line-height:1.5;transition:transform .15s,border-color .15s,background .2s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.tap:hover{border-color:var(--a,var(--c2))}
+.tap:active{transform:scale(.97)}
+.tap:focus-visible{outline:4px solid var(--c4);outline-offset:3px}
+.tap.q{display:flex;align-items:center;justify-content:space-between;gap:1em;width:100%;text-align:right;box-sizing:border-box}
+.tap.q[aria-expanded="true"]{border-color:var(--c5)}
+.tap.q[aria-expanded="true"]::after{content:"✓";color:var(--c5);border-color:var(--c5)}
+.hd>.tap.q{background:transparent;border:0;border-bottom:2px dashed var(--line);border-radius:0;padding-inline:0;font-family:var(--f-hadith);font-size:1.25em;font-weight:700}
+.rv{max-height:0;opacity:0;overflow:hidden;transform:translateY(14px) scale(.97);transition:max-height .55s ease,opacity .5s ease,transform .55s cubic-bezier(.3,1.4,.5,1);margin-top:0}
+.rv.open{max-height:34rem;opacity:1;transform:none;margin-top:.1em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+.tap.big{font-size:1.15em;min-height:4rem;font-weight:700;color:var(--on);border-color:transparent}
+.tap.big.ok{background:var(--c5)}
+.tap.big.no{background:var(--c3)}
+.tap.big[aria-expanded="true"]{outline:4px solid var(--ink);outline-offset:3px}
+.qstack{display:flex;flex-direction:column;gap:1em;width:100%;max-width:27rem;justify-self:center}
+.qbtn{display:flex;align-items:center;justify-content:space-between;gap:1em;min-height:4.6rem;font-size:1.05em;text-align:right}
+.qbtn .bd{display:none;font-weight:700;padding:.15em 1em;border-radius:2em;color:var(--on);white-space:nowrap}
+.qbtn .bd.yes{background:var(--c5)}.qbtn .bd.no{background:var(--c3)}
+.qbtn.shown{border-color:var(--c4)}
+.qbtn.shown .bd{display:inline-block;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+.qbtn .hintx{font-size:.62em;font-weight:500;color:var(--muted2);border:2px solid var(--line);border-radius:2em;padding:.05em .8em}
+.qbtn.shown .hintx{display:none}
+.in.one{grid-template-columns:1fr}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:.9em}
+.qgrid.three{grid-template-columns:1fr}
+.qc{background:var(--card);border:3px solid var(--line);border-radius:1.1em;padding:.7em 1em;display:flex;flex-direction:column;gap:.55em;transition:border-color .2s}
+.qc.ok{border-color:var(--c5)}.qc.no{border-color:var(--c3)}
+.st-q{font-size:1em;font-weight:600;line-height:1.6}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.6em}
+.mopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6em}
+.opt.sel-ok,.opt.right{background:var(--c5);color:var(--on);border-color:var(--c5)}
+.opt.sel-no{background:var(--c3);color:var(--on);border-color:var(--c3)}
+.opt[aria-disabled="true"]{cursor:default}
+.fb{margin:0;font-size:.78em;line-height:1.6}
+.fb .b{display:inline-block;padding:0 .8em;border-radius:2em;color:var(--on);font-weight:700;margin-inline-end:.4em}
+.fb .b.ok{background:var(--c5)}.fb .b.no{background:var(--c3)}
+.rowbtn{display:flex;gap:.8em}
+.tap.rs{background:transparent;min-height:2.8rem;font-size:.8em}
+@media (max-width:820px){.duo,.opts{grid-template-columns:1fr 1fr}.qgrid{grid-template-columns:1fr}.qstack{max-width:100%}}
+
+/* v6 */
+.qgrid.cols3{grid-template-columns:repeat(3,1fr)}
+.meter{background:var(--card);border:2px solid var(--line);border-radius:1em;padding:.6em 1em}
+.mlab{display:flex;justify-content:space-between;align-items:baseline;font-size:.8em;font-weight:600;margin-bottom:.3em}
+.mlab b{font-size:1.3em;color:var(--at)}
+.mtrack{height:1.3rem;border-radius:1rem;background:var(--line);overflow:hidden}
+.mtrack i{display:block;height:100%;width:100%;background:hsl(calc(var(--t,100)*1.2),72%,46%);transition:width 2.6s ease,background .6s}
+.nar{margin:0;min-height:5.6em;font-size:.88em;line-height:1.75;background:var(--card);border-radius:1em;padding:.6em 1em;border:2px solid var(--line)}
+.nar b{color:var(--at)}
+.schoices{display:grid;grid-template-columns:1fr 1fr;gap:.7em}
+.schoices .tap{min-height:3.6rem;font-size:.85em}
+.schoices .tap.one{grid-column:1/-1}
+.vil{transition:transform 1.5s ease}
+.wolf{opacity:0}
+.wolf.on{opacity:1}
+.sheep{transition:opacity .9s}
+.sheep.gone{opacity:0}
+
+.tap.big.neu{background:var(--card);color:var(--ink);border-color:var(--line)}
+.tap.big.neu:hover{border-color:var(--c1)}
+.tap.q::after{content:none}
+@media (max-width:820px){.qgrid.cols3{grid-template-columns:1fr}.schoices{grid-template-columns:1fr}}
+
+.shgrid{display:grid;grid-template-columns:1fr 1fr;gap:1em;align-items:start}
+.shl,.shr{display:flex;flex-direction:column;gap:.7em}
+.sceneart{max-width:46rem;width:100%;align-self:center}
+.schoices{grid-template-columns:1fr}
+.vw{transition:transform 2.2s ease-in-out}
+.vi{transform-box:fill-box;transform-origin:50% 100%}
+.vw.walk .vi{animation:wk .5s ease-in-out infinite}
+@keyframes wk{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.6px)}}
+.sheep .sh2{transition:transform 1.6s ease}
+.sheep.scatter .sh2{transform:translate(var(--dx),var(--dy))}
+.sheep.eaten{opacity:0;transition:opacity .35s}
+.bl{opacity:0;transition:opacity .35s}
+.bl.on{opacity:1}
+.wolf{transition:opacity .6s,transform .55s ease}
+@media (max-width:820px){.shgrid{grid-template-columns:1fr}}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:.8rem;
+  padding:.6rem max(16px,env(safe-area-inset-right,0px)) calc(.6rem + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  background:var(--bg);border-top:2px solid var(--line);font-size:max(14px,.62em)}
+.bar .hint{color:var(--muted2)}
+.bar .ctl{display:flex;gap:.5rem;align-items:center}
+.bar button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:.6rem;padding:.25rem .8rem;cursor:pointer}
+.bar button:hover{border-color:var(--c2)}
+.bar button:focus-visible{outline:3px solid var(--c4);outline-offset:2px}
+.bar .cnt{font-variant-numeric:tabular-nums;color:var(--muted2);min-width:4.5em;text-align:center}
+.np{position:fixed;right:0;left:0;bottom:calc(3.3rem + env(safe-area-inset-bottom,0px));max-height:42vh;overflow-y:auto;z-index:7;background:var(--card);border-top:3px solid var(--c2);
+  padding:.9rem max(16px,env(safe-area-inset-right,0px)) .9rem max(16px,env(safe-area-inset-left,0px));font-size:max(15px,.6em);line-height:1.8}
+.np p+p{margin-top:.5em}
+.np .t{color:var(--at);font-weight:700}
+
+@media (max-width:820px){
+  .in{grid-template-columns:1fr;gap:1rem}
+  .art{max-width:15rem}
+  h1{font-size:2.2em}
+  .two{grid-template-columns:1fr}
+  .bar .hint{display:none}
+  .bar{flex-wrap:wrap;justify-content:center;gap:.3rem .6rem;padding-top:.4rem}
+  .bar button{padding:.2rem .55rem}
+  .np{bottom:calc(5.6rem + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){
+  .r{transition:none;transform:none}.prog i{transition:none}
+  .fl,.pl,.sp,.bn,.sw,.pop,.gr,.dash,.bgfx i{animation:none}
+  .draw{animation:none;stroke-dashoffset:0}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <pattern id="chk" width="3.6" height="3.6" patternUnits="userSpaceOnUse"><rect width="3.6" height="3.6" fill="#FFFFFF"/><rect width="1.8" height="1.8" fill="#D61F3A"/><rect x="1.8" y="1.8" width="1.8" height="1.8" fill="#D61F3A"/></pattern>
+  <linearGradient id="shade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1B2A4A" stop-opacity="0"/><stop offset=".55" stop-color="#1B2A4A" stop-opacity="0.04"/><stop offset="1" stop-color="#1B2A4A" stop-opacity=".2"/></linearGradient>
+  <symbol id="man" viewBox="0 0 60 100">
+    <path d="M6 100V62Q6 44 30 44Q54 44 54 62V100Z" fill="currentColor"/>
+    <circle cx="30" cy="27" r="13" fill="var(--skin)"/>
+    <path d="M14 30Q13 8 30 8Q47 8 46 30L47 40Q41 31 30 31Q19 31 13 40Z" fill="var(--cloth)" stroke="#C9C9D6" stroke-width="1"/>
+    <path d="M15 16Q30 5 45 16" stroke="#222" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  </symbol>
+</defs></svg>
+
+<div class="bgfx"><i></i><i></i><i></i></div>
+<div class="prog"><i id="pg"></i></div>
+<main class="stage" id="stage">
+
+<!-- 1 غلاف -->
+<section class="slide" data-n="1" style="--a:var(--c2)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">درس</p>
+    <h1>الصدق وآفات الكذب</h1>
+    <div class="rule"></div>
+    <p class="lead muted r">خلق يرفع صاحبه، وآفة تهدم الثقة</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="رسم شمس وشاب">
+    <g class="sp" style="transform-origin:150px 120px"><g stroke="var(--c2)" stroke-width="7" stroke-linecap="round">
+      <line x1="150" y1="30" x2="150" y2="12"/><line x1="150" y1="30" x2="150" y2="12" transform="rotate(45 150 120)"/><line x1="150" y1="30" x2="150" y2="12" transform="rotate(90 150 120)"/><line x1="150" y1="30" x2="150" y2="12" transform="rotate(135 150 120)"/><line x1="150" y1="30" x2="150" y2="12" transform="rotate(180 150 120)"/><line x1="150" y1="30" x2="150" y2="12" transform="rotate(225 150 120)"/><line x1="150" y1="30" x2="150" y2="12" transform="rotate(270 150 120)"/><line x1="150" y1="30" x2="150" y2="12" transform="rotate(315 150 120)"/>
+    </g></g>
+    <circle cx="150" cy="120" r="62" fill="var(--c2)"/>
+    <ellipse cx="150" cy="240" rx="90" ry="10" fill="var(--line)"/>
+    <g class="ch" data-o='{"x": 150, "y": 242, "s": 0.72, "k": "kid", "st": "bint", "mood": "smile", "pose": "wave"}'></g>
+    <g class="fl"><circle cx="52" cy="70" r="24" fill="var(--c5)"/><path d="M41 70l8 9 14-17" stroke="var(--on)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g class="fl" style="animation-delay:-1.4s"><circle cx="252" cy="96" r="20" fill="var(--c4)"/><text x="252" y="106" text-anchor="middle" fill="var(--on)" font-size="28">؟</text></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> السلام عليكم يا شباب. درسنا اليوم عن خلق عظيم يحبه الله، وهو الصدق، وعن آفة تهدم الثقة بين الناس، وهي الكذب.</p>
+    <p><span class="t">أسأل:</span> من يعرف ما عكس الصدق؟ أترك لهم المجال ثم أنتقل.</p>
+    <p><span class="t">تنبيه لي:</span> بعد كل محور أطرح أسئلة المسابقة من أوراقي وأسجّل الفائزين.</p>
+  </div>
+</div></section>
+
+<!-- 2 موقف السنة -->
+<section class="slide" data-n="2" style="--a:var(--c4)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">موقف</p>
+    <h2>تخيّل معي</h2>
+    <p class="lead r">سألك المشرف: «تسنّنت ولا لا؟» وأنت ما تسنّنت.</p>
+    <p class="q-big r">وش تقول؟</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="مشرف يسأل شابًا">
+    <ellipse cx="150" cy="242" rx="136" ry="9" fill="var(--line)"/>
+    <g class="ch" data-o='{"x": 62, "y": 242, "s": 0.66, "k": "adult", "st": "raz", "bd": "black", "mood": "stern", "pose": "point", "sk": "#E0AC7C"}'></g>
+    <g class="ch" data-o='{"x": 232, "y": 242, "s": 0.66, "k": "kid", "st": "mur", "mood": "confused", "pose": "shrug", "sk": "#EBBE92", "fl": true}'></g>
+    <g class="fl"><rect x="8" y="12" width="156" height="46" rx="16" fill="var(--c1)"/><path d="M48 58l8 16 12-16z" fill="var(--c1)"/><text x="86" y="42" text-anchor="middle" fill="var(--on)" font-size="15">تسنّنت ولا لا؟</text></g>
+    <g class="fl" style="animation-delay:-1.2s"><circle cx="232" cy="52" r="28" fill="var(--c2)"/><circle cx="212" cy="92" r="6" fill="var(--c2)"/><text x="232" y="65" text-anchor="middle" fill="#0B1220" font-size="36">؟</text></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> تخيّلوا معي هذا الموقف... (أقرأ الموقف).</p>
+    <p><span class="t">أسأل:</span> وش تقول للمشرف؟ أسمع من ثلاثة أو أربعة ولا أعلّق الآن، وأخبرهم أننا سنرجع إلى الموقف في نهاية الدرس.</p>
+    <p><span class="t">الجواب الصحيح:</span> «ما تسنّنت»، بلا عذر كاذب.</p>
+  </div>
+</div></section>
+
+<!-- 3 تعريف -->
+<section class="slide" data-n="3" style="--a:var(--c1)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">تعريف</p>
+    <h2>ما الكذب؟</h2>
+    <p class="lead r">أن أقول كلامًا أعرف أنه غير صحيح.</p>
+    <p class="ex r"><span class="lb">مثال:</span> ما تسنّنت، فتقول للمشرف: «تسنّنت!»</p>
+    <p class="muted small r">و«الكذّاب» هو من يكثر من الكذب حتى يصير عادةً عنده.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="الفرق بين ما قلت وما حصل">
+    <g class="fl"><rect x="30" y="14" width="240" height="70" rx="20" fill="var(--c1)"/><text x="150" y="58" text-anchor="middle" fill="var(--on)" font-size="22">قلت: «تسنّنت»</text></g>
+    <g class="pl"><circle cx="150" cy="130" r="26" fill="var(--c2)"/><text x="150" y="141" text-anchor="middle" fill="#0B1220" font-size="34">≠</text></g>
+    <g class="fl" style="animation-delay:-1.5s"><rect x="30" y="176" width="240" height="70" rx="20" fill="var(--c3)"/><text x="150" y="220" text-anchor="middle" fill="var(--on)" font-size="22">الواقع: ما تسنّنت</text></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> الكذب أن أقول كلامًا أعرف أنه غير صحيح. وكلمة «كذّاب» تقال لمن يكثر من الكذب ويعتاد عليه.</p>
+    <p><span class="t">أسأل:</span> من يعطيني مثالًا على كذبة؟ هل الكذبة الصغيرة تعدّ كذبًا؟</p>
+  </div>
+</div></section>
+
+<!-- 4 سؤال -->
+<section class="slide" data-n="4" style="--a:var(--c4)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">سؤال</p>
+    <p class="q-big" style="font-size:2.7em">هل يكون المؤمن بخيلًا أو جبانًا؟</p>
+    <p class="lead muted r">فكّر.. وجاوب.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="علامة استفهام كبيرة">
+    <circle cx="150" cy="130" r="108" fill="var(--c4)" opacity=".14"/>
+    <g class="bn"><text x="150" y="205" text-anchor="middle" font-size="230" fill="var(--c4)" style="font-weight:800">؟</text></g>
+    <g class="fl"><circle cx="48" cy="56" r="12" fill="var(--c2)"/></g>
+    <g class="fl" style="animation-delay:-1s"><circle cx="258" cy="190" r="16" fill="var(--c3)"/></g>
+    <g class="fl" style="animation-delay:-2s"><circle cx="252" cy="52" r="9" fill="var(--c1)"/></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> قبل ما أقرأ الحديث أسألكم... (أقرأ السؤال).</p>
+    <p><span class="t">أسأل:</span> أترك الطلاب يجاوبون ولا أعلّق على الجواب. ثم أنتقل إلى الشريحة التالية وفيها الحديث.</p>
+  </div>
+</div></section>
+
+<!-- 5 حديث الموطأ -->
+<section class="slide" data-n="5" data-gate="rv5" style="--a:var(--c4)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">حديث</p>
+    <h2>من صفات المؤمن</h2>
+    <div class="qgrid cols3"><div class="qc tfq" data-ans="true" data-why="قد يخاف المؤمن أحيانًا."><p class="st-q">أيكون المؤمن جبانًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="وقد يبخل أحيانًا."><p class="st-q">أيكون المؤمن بخيلًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="لا، الكذب لا يليق بالمؤمن أبدًا."><p class="st-q">أيكون المؤمن كذّابًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div></div>
+    <div class="rv" id="rv5"><div class="col">
+      <div class="hd who">
+        <p class="tx">قيل لرسول الله ﷺ: أيكون المؤمن جبانًا؟ قال: «نعم»</p>
+        <p class="tx">قيل: أيكون المؤمن بخيلًا؟ قال: «نعم»</p>
+        <p class="tx">قيل: أيكون المؤمن كذّابًا؟ قال: «لا»</p>
+        <p class="src">رواه مالك في الموطأ</p>
+      </div>
+      <p><span class="lb">معناه:</span> قد يخاف المؤمن أو يبخل أحيانًا، لكن الكذب لا يليق به أبدًا.</p>
+      <p class="ex"><span class="lb">مثال:</span> تخاف من موقف محرج؟ لا تكذب، بل قل الحقيقة.</p>
+    </div></div>
+    <div class="rowbtn"><button type="button" class="tap rs" data-reset="tf">↻ إعادة</button></div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> قد يضعف المؤمن في الشجاعة أو الكرم، أما الكذب فيناقض الإيمان نفسه.</p>
+    <p><span class="t">بعد الحديث:</span> ماذا يعني «كذّاب»؟ (من يكثر الكذب ويعتاد عليه).</p>
+    <p><span class="t">ملاحظة لي:</span> الحديث في الموطأ مرسل عن صفوان بن سليم، وقال محققو مسند أحمد إن إسناده صحيح إلا أنه مرسل.</p>
+  </div>
+</div></section>
+
+<!-- 6 الثقة -->
+<section class="slide" data-n="6" style="--a:var(--c3)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">الآفة الأولى</p>
+    <h2>الكذب يضيّع ثقة الناس</h2>
+    <p class="lead r">إذا كذبت كثيرًا، لا يصدّقك أحد، حتى لو صدقت.</p>
+    <p class="ex r"><span class="lb">مثال:</span> تقول لأصحابك: «فزنا في المباراة!» فلا يصدّقونك، لأنك كذبت عليهم من قبل.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="مقياس الثقة ينزل مع كل كذبة">
+    <line x1="20" y1="226" x2="280" y2="226" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/>
+    <rect class="gr" x="30" y="40" width="46" height="186" rx="10" fill="var(--c5)"/>
+    <rect class="gr" x="90" y="100" width="46" height="126" rx="10" fill="var(--c2)" style="animation-delay:.3s"/>
+    <rect class="gr" x="150" y="156" width="46" height="70" rx="10" fill="#F2812F" style="animation-delay:.6s"/>
+    <rect class="gr" x="210" y="198" width="46" height="28" rx="10" fill="var(--c3)" style="animation-delay:.9s"/>
+    <text x="53" y="30" text-anchor="middle" fill="var(--ink)" font-size="15">الثقة</text>
+    <text x="233" y="190" text-anchor="middle" fill="var(--ink)" font-size="15">كذبة</text>
+    <g class="fl"><path d="M262 96l-14 26h12l-8 24 22-32h-13z" fill="var(--c2)"/></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> أول ضرر للكذب أنه يضيّع ثقة الناس بنا. الكذّاب إذا كذب كثيرًا لا يصدّقه أحد حتى لو قال الصدق.</p>
+    <p><span class="t">أسأل:</span> وش تسوي لو كذب عليك صاحبك مرتين ثم قال لك كلامًا صحيحًا؟ (سنرى هذا في مشهد الراعي).</p>
+    <p><span class="t">تنبيه من أوراقي:</span> «كفى بالمرء كذبًا أن يحدّث بكلّ ما سمع» (رواه مسلم في مقدمة صحيحه). فلا نرسل رسالة في الواتساب قبل أن نتأكد منها.</p>
+  </div>
+</div></section>
+
+<!-- 16 مشهد الراعي -->
+<section class="slide" data-n="16" data-id="shep" style="--a:var(--c1)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">مشهد تفاعلي</p>
+    <h2>الراعي وأهل القرية</h2>
+    <svg class="art sceneart" id="shScene" viewBox="0 70 400 175" role="img" aria-label="القرية في جهة، والراعي مع غنمه على التل في الجهة الثانية">
+    <path d="M0 150Q60 130 130 150T260 140V245H0Z" fill="#8FC9A3" opacity=".55"/>
+    <path d="M0 170Q80 158 160 178T300 190V245H0Z" fill="#6DB589"/>
+    <g><rect x="12" y="140" width="34" height="30" fill="#E9C79A"/><path d="M6 142L29 120L52 142Z" fill="#C2553A"/><rect x="24" y="152" width="10" height="18" fill="#8A5A2B"/>
+       <rect x="56" y="148" width="30" height="24" fill="#EBD2A8"/><path d="M51 150L71 132L91 150Z" fill="#B24A32"/><rect x="66" y="158" width="9" height="14" fill="#8A5A2B"/>
+       <rect x="96" y="142" width="32" height="28" fill="#E4C08C"/><path d="M91 144L112 124L133 144Z" fill="#C2553A"/><rect x="108" y="154" width="9" height="16" fill="#8A5A2B"/></g>
+    <path d="M205 244Q230 150 330 150Q400 150 400 200V245Z" fill="#4FA574"/>
+    <path d="M205 244Q240 175 330 172Q400 172 400 215V245Z" fill="#3E9566"/>
+    <path d="M60 196Q130 206 170 206T250 214" fill="none" stroke="#D9C39A" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+    <path d="M60 196Q130 206 170 206T250 214" fill="none" stroke="#C4AB78" stroke-width="2" stroke-dasharray="6 9" stroke-linecap="round" opacity=".7"/>
+    <g class="sheep" style="--dx:-30px;--dy:12px" transform="translate(262 200)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:-22px;--dy:-14px" transform="translate(285 208)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:10px;--dy:-20px" transform="translate(305 196)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:26px;--dy:10px" transform="translate(330 206)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:40px;--dy:-8px" transform="translate(352 214)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:32px;--dy:-22px" transform="translate(375 200)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:-34px;--dy:16px" transform="translate(270 222)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:-6px;--dy:22px" transform="translate(296 226)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:14px;--dy:20px" transform="translate(320 222)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:30px;--dy:18px" transform="translate(345 230)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:40px;--dy:12px" transform="translate(388 222)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g><g class="sheep" style="--dx:-40px;--dy:-6px" transform="translate(250 214)"><g class="sh2"><ellipse cx="0" cy="-8" rx="10" ry="6.5" fill="#F6F6F8" stroke="#CFCFD8" stroke-width=".8"/><circle cx="-5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="5" cy="-11" r="4" fill="#F6F6F8"/><circle cx="11" cy="-8" r="3.3" fill="#34343C"/><path d="M-5 -2v5M4 -2v5" stroke="#34343C" stroke-width="1.8" stroke-linecap="round"/></g></g>
+    <g class="bl" id="shBl0" transform="translate(262 200)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl1" transform="translate(285 208)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl2" transform="translate(305 196)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl3" transform="translate(330 206)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl4" transform="translate(352 214)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl5" transform="translate(375 200)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl6" transform="translate(270 222)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl7" transform="translate(296 226)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl8" transform="translate(320 222)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl9" transform="translate(345 230)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl10" transform="translate(388 222)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g><g class="bl" id="shBl11" transform="translate(250 214)"><ellipse cx="0" cy="-2" rx="13" ry="4.2" fill="#A50F18"/><ellipse cx="-4" cy="-3" rx="6" ry="2.2" fill="#C41822"/><circle cx="10" cy="-7" r="1.7" fill="#A50F18"/><circle cx="-11" cy="-6" r="1.4" fill="#A50F18"/><circle cx="3" cy="-10" r="1.2" fill="#C41822"/></g>
+    <g class="wolf" id="shWolf" style="transform:translate(222px,224px)"><g class="pop">
+      <ellipse cx="0" cy="-12" rx="17" ry="8" fill="#6B7280"/><path d="M13 -18L28 -14L33 -8L26 -5L13 -6Z" fill="#6B7280"/><path d="M16 -19L19 -26L23 -17Z" fill="#6B7280"/><path d="M-15 -14Q-28 -20 -30 -10Q-24 -12 -16 -6Z" fill="#6B7280"/>
+      <rect x="-10" y="-6" width="4" height="9" rx="1.6" fill="#5B6270"/><rect x="6" y="-6" width="4" height="9" rx="1.6" fill="#5B6270"/><circle cx="23" cy="-12" r="1.5" fill="#F5C518"/></g></g>
+    <g class="vw" id="shW0" data-dx="165" data-dy="18"><g class="vi"><g class="ch" id="shC1" data-o='{"x": 40, "y": 190, "s": 0.2, "k": "adult", "pose": "down", "sk": "#E8B88C", "hd": "cap"}'></g></g></g><g class="vw" id="shW1" data-dx="162" data-dy="18"><g class="vi"><g class="ch" id="shC2" data-o='{"x": 55, "y": 190, "s": 0.2, "k": "adult", "pose": "down", "sk": "#D9A06B", "hd": "hair", "bd": "black"}'></g></g></g><g class="vw" id="shW2" data-dx="159" data-dy="18"><g class="vi"><g class="ch" id="shC3" data-o='{"x": 70, "y": 190, "s": 0.2, "k": "adult", "pose": "down", "sk": "#EBBE92", "hd": "cap", "bd": "black"}'></g></g></g><g class="vw" id="shW3" data-dx="156" data-dy="18"><g class="vi"><g class="ch" id="shC4" data-o='{"x": 85, "y": 190, "s": 0.2, "k": "adult", "pose": "down", "sk": "#C98E5E", "hd": "hair"}'></g></g></g><g class="vw" id="shW4" data-dx="153" data-dy="18"><g class="vi"><g class="ch" id="shC5" data-o='{"x": 100, "y": 190, "s": 0.2, "k": "adult", "pose": "down", "sk": "#E0AC7C", "hd": "cap"}'></g></g></g><g class="vw" id="shW5" data-dx="164" data-dy="17"><g class="vi"><g class="ch" id="shC6" data-o='{"x": 47, "y": 199, "s": 0.2, "k": "adult", "pose": "down", "sk": "#E8B88C", "hd": "hair", "bd": "black"}'></g></g></g><g class="vw" id="shW6" data-dx="161" data-dy="17"><g class="vi"><g class="ch" id="shC7" data-o='{"x": 62, "y": 199, "s": 0.2, "k": "adult", "pose": "down", "sk": "#D9A06B", "hd": "cap", "bd": "black"}'></g></g></g><g class="vw" id="shW7" data-dx="158" data-dy="17"><g class="vi"><g class="ch" id="shC8" data-o='{"x": 77, "y": 199, "s": 0.2, "k": "adult", "pose": "down", "sk": "#EBBE92", "hd": "hair"}'></g></g></g><g class="vw" id="shW8" data-dx="155" data-dy="17"><g class="vi"><g class="ch" id="shC9" data-o='{"x": 92, "y": 199, "s": 0.2, "k": "adult", "pose": "down", "sk": "#C98E5E", "hd": "cap"}'></g></g></g><g class="vw" id="shW9" data-dx="152" data-dy="17"><g class="vi"><g class="ch" id="shC10" data-o='{"x": 107, "y": 199, "s": 0.2, "k": "adult", "pose": "down", "sk": "#E0AC7C", "hd": "hair", "bd": "black"}'></g></g></g>
+    <path d="M388 213V162Q388 153 379 153" stroke="#8A5A2B" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g id="shShepW"><g class="ch" id="shC0" data-o='{"x":370,"y":213,"s":0.3,"k":"adult","pose":"down","sk":"#EBBE92","hd":"cap"}'></g></g>
+    <text x="70" y="118" text-anchor="middle" fill="var(--ink)" font-size="12" opacity=".75">القرية</text>
+    <text x="330" y="140" text-anchor="middle" fill="var(--ink)" font-size="12" opacity=".75">المرعى</text>
+  </svg>
+    <div class="shgrid">
+      <div class="shl"><div class="meter"><div class="mlab"><span>ثقة أهل القرية في الراعي</span><b id="shPct">١٠٠٪</b></div><div class="mtrack"><i id="shFill" style="--t:100"></i></div></div>
+        <div class="schoices" id="shChoices"></div></div>
+      <div class="shr"><p class="nar" id="shNar" aria-live="polite"></p>
+        <div class="rowbtn"><button type="button" class="tap rs" data-sh="reset">↻ إعادة المشهد</button></div></div>
+    </div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> هذا مشهد الراعي وأهل القرية. عندنا شريط يبيّن ثقة أهل القرية في الراعي. في كل موقف يختار أحد الطلاب: هل يكذب الراعي أو يصدق؟ ولاحظوا: الثقة تنزل بسرعة مع الكذب، وترجع ببطء مع الصدق.</p>
+    <p><span class="t">المسار:</span> يكذب ثلاث مرات، فيأتي في الأولى عشرة من أهل القرية، وفي الثانية ستة، وفي الثالثة ثلاثة، وتنزل الثقة، ثم يأتي الذئب فعلًا فيصرخ ولا يصدّقه أحد، فيأكل الذئب الغنم كلها. بعدها نحاول نرجّع الثقة بمواقف يصدق فيها، فتزيد قليلًا قليلًا حتى ترجع كاملة.</p>
+    <p><span class="t">أسأل:</span> كم كذبة احتاج الراعي ليخسر ثقتهم؟ وكم موقف صدق احتاج ليستردّها؟ وش نتعلم؟ (الثقة تضيع بسرعة وترجع بصعوبة).</p>
+    <p><span class="t">تذكير لي:</span> محور أبو دبّاس مع حمد المناع (فرعي، إن حضر حمد) موضعه المناسب هنا.</p>
+  </div>
+</div></section>
+
+<!-- 7 حبل الكذب قصير -->
+<section class="slide" data-n="7" style="--a:var(--c2)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">الآفة الثانية</p>
+    <h2>حبل الكذب قصير</h2>
+    <div class="flow">
+      <div class="st r"><b>الكذبة</b>قال طالب للمشرف: «تسنّنت قبل الصلاة».</div>
+      <div class="st end r"><b>النهاية</b>قال طالب ثاني: «كذّاب، ما تسنّن!»... فانكشفت الكذبة.</div>
+    </div>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="حبل قصير ينتهي سريعًا">
+    <g class="sw"><path d="M20 130H170" stroke="#C9A26B" stroke-width="18" stroke-linecap="round"/>
+    <path d="M20 130H170" stroke="#8A5A2B" stroke-width="18" stroke-linecap="round" stroke-dasharray="7 9" opacity=".55"/>
+    <path d="M170 124l22-8M170 130l26 0M170 136l22 8M172 121l14-14M172 139l14 14" stroke="#C9A26B" stroke-width="4" stroke-linecap="round"/></g>
+    <path d="M206 130H282" stroke="var(--muted2)" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 10" opacity=".7"/>
+    <g class="fl"><rect x="20" y="40" width="130" height="44" rx="16" fill="var(--c3)"/><path d="M110 84l6 14 12-14z" fill="var(--c3)"/><text x="85" y="68" text-anchor="middle" fill="var(--on)" font-size="16">تسنّنت قبل الصلاة</text></g>
+    <g class="fl" style="animation-delay:-1.3s"><circle cx="248" cy="188" r="30" fill="var(--c2)"/><text x="248" y="202" text-anchor="middle" fill="#0B1220" font-size="40">!</text></g>
+    <text x="150" y="226" text-anchor="middle" fill="var(--ink)" font-size="19">حبل الكذب قصير</text>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> يقولون: «حبل الكذب قصير»، أي أن الكذبة لا تمتد طويلًا قبل أن تنكشف. قال طالب للمشرف إنه تسنّن قبل الصلاة، فقال طالب ثاني: «كذّاب، ما تسنّن!»، فانكشفت الكذبة أمام الجميع.</p>
+    <p><span class="t">أسأل:</span> هل جرّب أحدكم أن انكشف كذبه؟ (دون ذكر أسماء). وش الحل من البداية؟ (نقول الحقيقة من أول مرة).</p>
+  </div>
+</div></section>
+
+<!-- 8 كذبة تجرّ كذبة -->
+<section class="slide" data-n="8" style="--a:var(--c3)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">الآفة الثالثة</p>
+    <h2>كذبة تجرّ كذبة</h2>
+    <div class="flow">
+      <div class="st r"><b>الكذبة ١</b>ضرب طالب زميله، فسأله المعلم: «هل ضربته؟» فقال: «ما ضربته!»</div>
+      <div class="st r"><b>الكذبة ٢</b>شهد عليه الطلاب، فاضطر يقول: «هو اللي بدأ!» وهو كاذب.</div>
+      <div class="st end r"><b>الكذبة ٣</b>ما صدّقه المعلم، فاضطر يحلف بالله إنه صادق... وهو كاذب!</div>
+    </div>
+    <p class="ex r"><span class="lb">تذكّر:</span> كل كذبة تحتاج كذبة أكبر منها، حتى وصل إلى الحلف بالله كاذبًا.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="كرة ثلج تكبر وهي تتدحرج">
+    <path d="M10 70L290 200" stroke="var(--line)" stroke-width="8" stroke-linecap="round"/>
+    <g class="fl"><circle cx="52" cy="76" r="16" fill="var(--c1)"/><text x="52" y="82" text-anchor="middle" fill="var(--on)" font-size="14">١</text></g>
+    <g class="fl" style="animation-delay:-.8s"><circle cx="118" cy="104" r="26" fill="var(--c2)"/><text x="118" y="112" text-anchor="middle" fill="#0B1220" font-size="20">٢</text></g>
+    <g class="fl" style="animation-delay:-1.6s"><circle cx="214" cy="132" r="48" fill="var(--c3)"/><text x="214" y="143" text-anchor="middle" fill="var(--on)" font-size="30">!</text></g>
+    <g stroke="var(--muted2)" stroke-width="4" stroke-linecap="round" opacity=".6"><line x1="150" y1="64" x2="178" y2="64"/><line x1="160" y1="52" x2="190" y2="52"/></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> الكذبة لا تبقى وحدها. طالب ضرب زميله فسأله المعلم، فقال: «ما ضربته». شهد عليه الطلاب فاحتاج كذبة أكبر: «هو اللي بدأ». ما صدّقه المعلم فاحتاج أكبر منها: حلف بالله إنه صادق وهو كاذب. كل كذبة جرّت ما بعدها.</p>
+    <p><span class="t">أسأل:</span> وش كان الحل من أول لحظة؟ (أقول: أنا ضربته، وأعتذر). وش يصير لو اعترف من البداية؟ (مشكلة صغيرة وتنتهي).</p>
+  </div>
+</div></section>
+
+<!-- 8 المنافق -->
+<section class="slide" data-n="8" style="--a:var(--c3)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">الآفة الرابعة</p>
+    <h2>الكذب علامة من علامات المنافق</h2>
+    <div class="hd bad r">
+      <p class="tx">آيةُ المنافقِ ثلاثٌ: إذا حدَّثَ كَذَبَ، وإذا وعدَ أخلفَ، وإذا اؤتُمِنَ خانَ</p>
+      <p class="src">متفق عليه: البخاري (٣٣)، ومسلم (٥٩)</p>
+    </div>
+    <p class="r"><span class="lb">معناه:</span> «آية» أي علامة. ومن علامات المنافق أنه يكذب إذا تحدّث.</p>
+    <p class="ex r"><span class="lb">مثال:</span> تقول لأصحابك كلامًا ما صار، لتظهر أمامهم بطلًا.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="قناع بوجهين">
+    <g class="sw"><path d="M150 30a92 92 0 0 0 0 190z" fill="var(--c1)"/><path d="M150 30a92 92 0 0 1 0 190z" fill="var(--c3)"/>
+    <circle cx="112" cy="102" r="12" fill="var(--on)"/><circle cx="188" cy="102" r="12" fill="var(--on)"/>
+    <path d="M100 162q22 24 50 0" stroke="var(--on)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M150 162q28-22 50 0" stroke="var(--on)" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g class="fl"><circle cx="40" cy="40" r="11" fill="var(--c2)"/></g>
+    <g class="fl" style="animation-delay:-1.5s"><circle cx="268" cy="214" r="14" fill="var(--c4)"/></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> النبي ﷺ أخبرنا أن للمنافق ثلاث علامات، وأولها: إذا تحدّث كذب. فالكذب ليس صفة جميلة، ولا نحب أن نشبه المنافقين.</p>
+    <p><span class="t">أسأل:</span> أكمل: آية المنافق ثلاث: إذا حدّث ... (كذب). من يذكر العلامات الثلاث؟ (من يجيب أولًا يأخذ نقطة).</p>
+  </div>
+</div></section>
+
+<!-- 9 المزاح -->
+<section class="slide" data-n="9" data-gate2="rv9c" style="--a:var(--c2)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">الآفة الخامسة</p>
+    <h2>الكذب في المزاح</h2>
+    <div class="qc mq" data-c="1" data-gate="rv9a"><p class="st-q">أيجوز أن أكذب لأضحك الناس؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">يجوز</button><button type="button" class="tap opt" data-i="1">ما يجوز</button></div><p class="fb" hidden></p></div>
+    <div class="rv" id="rv9a"><div class="hd bad">
+      <p class="tx">ويلٌ لِلَّذِي يُحَدِّثُ بالحدِيثِ لِيُضْحِكَ بِهِ القوْمَ فيَكَذِبُ ويلٌ لَهُ ويلٌ لَهُ</p>
+      <p class="src">رواه أبو داود (٤٩٩٠)، والترمذي (٢٣١٥) وقال: حسن</p>
+    </div></div>
+    <div class="qc mq" data-c="0" data-gate="rv9b"><p class="st-q">هل كان النبي ﷺ يمزح مع أصحابه؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">يمزح ولا يقول إلا حقًّا</button><button type="button" class="tap opt" data-i="1">يمزح وقد يكذب أحيانًا</button><button type="button" class="tap opt" data-i="2">لا يمزح أبدًا</button></div><p class="fb" hidden></p></div>
+    <div class="rv" id="rv9b"><div class="hd">
+      <p class="tx">قالوا: يا رسولَ اللهِ، إنَّك تُداعِبُنا! قال: إنِّي لا أقولُ إلَّا حقًّا</p>
+      <p class="src">رواه الترمذي (١٩٩٠) وقال: حسن</p>
+    </div></div>
+    <div class="rv" id="rv9c"><p><span class="lb">معناهما:</span> المزاح حلو، لكن بدون كذب!</p></div>
+  </div>
+  <svg class="art" style="max-width:20rem" viewBox="0 0 300 260" role="img" aria-label="مثلث تحذير وفقاعة ضحك">
+    <g class="pl"><path d="M150 24L262 220H38z" fill="var(--c2)" stroke="var(--c2)" stroke-width="14" stroke-linejoin="round"/><text x="150" y="196" text-anchor="middle" fill="#0B1220" font-size="120" style="font-weight:800">!</text></g>
+    <g class="fl"><rect x="196" y="18" width="96" height="42" rx="16" fill="var(--c4)"/><text x="244" y="47" text-anchor="middle" fill="var(--on)" font-size="20">هههه</text></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> بعض الناس يكذب ليضحك أصحابه، وحذّر النبي ﷺ من هذا: «ويلٌ له» قالها مرتين. وهو نفسه كان يمزح مع أصحابه لكنه قال: «إني لا أقول إلا حقًّا». فالمزاح مباح والكذب فيه ليس مباحًا، والضحك يكفيه موقف حقيقي أو طرفة صادقة.</p>
+    <p><span class="t">أسأل:</span> صح أم خطأ: يجوز أن أكذب لأضحك أصحابي؟ (خطأ). ماذا قال النبي لما قالوا إنك تمازحنا؟</p>
+    <p><span class="t">أمهّد:</span> بعد قليل قصة أبي سفيان مع هرقل.</p>
+  </div>
+</div></section>
+
+<!-- 10 هرقل (١) -->
+<section class="slide" data-n="10" style="--a:var(--c4)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">قصة أبي سفيان مع هرقل (١)</p>
+    <h2>هرقل يسأل عن النبي ﷺ</h2>
+    <p class="r">كان أبو سفيان في الشام مع تجّار من قريش، وكان مشركًا يومها، فأرسل إليهم هرقل ملك الروم، فجاؤوه وهو في مجلسه وحوله عظماء الروم.</p>
+    <div class="hd who r">
+      <p class="tx">أَيُّكُمْ أَقْرَبُ نَسَبًا بِهَذَا الرَّجُلِ الَّذِي يَزْعُمُ أَنَّهُ نَبِيٌّ؟ فَقَالَ أَبُو سُفْيَانَ: فَقُلْتُ أَنَا أَقْرَبُهُمْ نَسَبًا</p>
+      <p class="src">رواه البخاري (٧)</p>
+    </div>
+    <p class="r"><span class="lb">معناه:</span> أراد هرقل أن يعرف الحقيقة، فسأل أقرب الحاضرين نسبًا إلى النبي ﷺ.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="قصر وعرش وتاج وعلامة استفهام">
+    <ellipse cx="150" cy="240" rx="140" ry="9" fill="var(--line)"/>
+    <path d="M30 100L150 40L270 100Z" fill="var(--c4)"/><rect x="40" y="100" width="220" height="14" fill="var(--c2)"/>
+    <g fill="var(--card)" stroke="var(--line)" stroke-width="3"><rect x="52" y="114" width="26" height="112"/><rect x="104" y="114" width="26" height="112"/><rect x="170" y="114" width="26" height="112"/><rect x="222" y="114" width="26" height="112"/></g>
+    <rect x="40" y="226" width="220" height="14" fill="var(--c2)"/>
+    <path d="M132 226V176Q132 160 150 160Q168 160 168 176V226Z" fill="var(--c3)"/>
+    <g class="fl"><path d="M126 62l6-22 12 14 6-18 6 18 12-14 6 22z" fill="var(--c2)" stroke="#B88700" stroke-width="2"/></g>
+    <g class="fl" style="animation-delay:-1s"><circle cx="248" cy="40" r="22" fill="var(--c1)"/><text x="248" y="52" text-anchor="middle" fill="var(--on)" font-size="32">؟</text></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> نبدأ القصة من صحيح البخاري. أبو سفيان بن حرب كان يومها مشركًا من قريش، وكان في الشام للتجارة. أرسل إليهم هرقل ملك الروم فأتوه في بيت المقدس، ودعاهم في مجلسه وحوله عظماء الروم، ودعا مترجمه.</p>
+    <p><span class="t">ثم:</span> سأل: أيكم أقرب نسبًا بهذا الرجل الذي يزعم أنه نبي؟ قال أبو سفيان: أنا أقربهم نسبًا.</p>
+    <p><span class="t">أسأل:</span> من الملك؟ (هرقل). لماذا استدعاهم؟ (ليسأل عن النبي ﷺ). هل كان أبو سفيان مسلمًا وقتها؟ (لا).</p>
+  </div>
+</div></section>
+
+<!-- 11 هرقل (٢) -->
+<section class="slide" data-n="11" style="--a:var(--c3)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">قصة أبي سفيان مع هرقل (٢)</p>
+    <h2>«فإن كذبني فكذّبوه»</h2>
+    <div class="hd who r">
+      <p class="tx">أَدْنُوهُ مِنِّي، وَقَرِّبُوا أَصْحَابَهُ فَاجْعَلُوهُمْ عِنْدَ ظَهْرِهِ، ثُمَّ قَالَ لِتَرْجُمَانِهِ: قُلْ لَهُمْ إِنِّي سَائِلٌ هَذَا عَنْ هَذَا الرَّجُلِ، فَإِنْ كَذَبَنِي فَكَذِّبُوهُ</p>
+      <p class="src">قول هرقل، رواه البخاري (٧)</p>
+    </div>
+    <p class="r"><span class="lb">معناه:</span> جعل هرقل أصحاب أبي سفيان خلفه، وطلب منهم أن يكذّبوه إن كذب.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="فقاعات كلام وعلامات تعجب خلف خط">
+    <g class="fl"><rect x="30" y="20" width="240" height="70" rx="22" fill="var(--c4)"/><path d="M200 90l-6 20 24-20z" fill="var(--c4)"/><text x="150" y="64" text-anchor="middle" fill="var(--on)" font-size="21">فإن كذبني فكذّبوه</text></g>
+    <path d="M20 150H280" stroke="var(--muted2)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" opacity=".7"/>
+    <g class="pl"><circle cx="54" cy="200" r="22" fill="var(--c2)"/><text x="54" y="212" text-anchor="middle" fill="#0B1220" font-size="30">!</text></g>
+    <g class="pl" style="animation-delay:-.5s"><circle cx="120" cy="200" r="22" fill="var(--c1)"/><text x="120" y="212" text-anchor="middle" fill="var(--on)" font-size="30">!</text></g>
+    <g class="pl" style="animation-delay:-1s"><circle cx="186" cy="200" r="22" fill="var(--c3)"/><text x="186" y="212" text-anchor="middle" fill="var(--on)" font-size="30">!</text></g>
+    <g class="pl" style="animation-delay:-1.5s"><circle cx="252" cy="200" r="22" fill="var(--c5)"/><text x="252" y="212" text-anchor="middle" fill="var(--on)" font-size="30">!</text></g>
+    <text x="150" y="246" text-anchor="middle" fill="var(--muted2)" font-size="13">خلف ظهره</text>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> هرقل طلب أن يقرّبوا أبا سفيان منه، وأن يجعلوا أصحابه خلف ظهره، ثم قال لمترجمه: قل لهم إني سائل هذا عن هذا الرجل، فإن كذبني فكذّبوه. فعرف أبو سفيان أن أصحابه سيكشفونه إن كذب.</p>
+    <p><span class="t">أسأل:</span> لماذا جعل هرقل أصحابه خلف ظهره؟ (ليكذّبوه إن كذب).</p>
+  </div>
+</div></section>
+
+<!-- 12 هرقل (٣) -->
+<section class="slide" data-n="12" style="--a:var(--c1)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">قصة أبي سفيان مع هرقل (٣)</p>
+    <h2>سأله فصدق</h2>
+    <p class="lead" style="font-size:1.1em">سأله هرقل عدة أسئلة، وأجاب أبو سفيان بالصدق. ومنها:</p>
+    <div class="qc tfq" data-ans="false" data-why="هذا ما أجاب به أبو سفيان." data-gate="rv12a"><p class="st-q"><span class="hq">فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ؟</span></p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div>
+    <div class="rv" id="rv12a"><div class="hd"><p class="tx">قُلْتُ: لَا</p></div></div>
+    <div class="qc mq" data-c="0" data-gate="rv12b"><p class="st-q"><span class="hq">قَالَ: مَاذَا يَأْمُرُكُمْ؟</span></p><div class="mopts"><button type="button" class="tap opt" data-i="0">بالصلاة والصدق والعفاف والصلة</button><button type="button" class="tap opt" data-i="1">بالتجارة والسفر</button><button type="button" class="tap opt" data-i="2">بالقتال فقط</button></div><p class="fb" hidden></p></div>
+    <div class="rv" id="rv12b"><div class="hd"><p class="tx">قُلْتُ: … وَيَأْمُرُنَا بِالصَّلَاةِ وَالصِّدْقِ وَالْعَفَافِ وَالصِّلَةِ</p><p class="src">رواه البخاري (٧)</p></div></div>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="سؤال وجواب">
+    <g class="fl"><rect x="20" y="20" width="200" height="74" rx="22" fill="var(--c4)"/><path d="M60 94l-4 24 26-24z" fill="var(--c4)"/><text x="120" y="66" text-anchor="middle" fill="var(--on)" font-size="21">هل كنتم تتهمونه؟</text></g>
+    <g class="fl" style="animation-delay:-1.4s"><rect x="80" y="140" width="200" height="74" rx="22" fill="var(--c1)"/><path d="M240 214l4 24-26-24z" fill="var(--c1)"/><text x="180" y="186" text-anchor="middle" fill="var(--on)" font-size="24">قلت: لا</text></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> سأله هرقل عن نسبه، وعن أتباعه، وهل كانوا يتهمونه بالكذب قبل دعوته، وهل يغدر، وبماذا يأمر. وأبو سفيان في كل ذلك صدق الجواب، وقال عن أمره: «يأمرنا بالصلاة والصدق والعفاف والصلة».</p>
+    <p><span class="t">أسأل:</span> هل كانوا يتهمونه بالكذب قبل ما يقول ما قال؟ (لا). ما الذي ذكره أبو سفيان من أوامر النبي ﷺ؟ (الصلاة والصدق والعفاف والصلة).</p>
+  </div>
+</div></section>
+
+<!-- 13 هرقل (٤) -->
+<section class="slide" data-n="13" style="--a:var(--c5)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">قصة أبي سفيان مع هرقل (٤)</p>
+    <h2>ماذا استنتج هرقل؟</h2>
+    <div class="hd r">
+      <p class="tx">فَقَدْ أَعْرِفُ أَنَّهُ لَمْ يَكُنْ لِيَذَرَ الْكَذِبَ عَلَى النَّاسِ وَيَكْذِبَ عَلَى اللَّهِ</p>
+      <p class="src">قول هرقل، رواه البخاري (٧)</p>
+    </div>
+    <p class="r"><span class="lb">معناه:</span> من لا يكذب على الناس لا يكذب على الله.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="علامة صح كبيرة">
+    <circle cx="150" cy="130" r="104" fill="var(--c5)" opacity=".16"/>
+    <g class="pl"><circle cx="150" cy="130" r="78" fill="var(--c5)"/><path class="draw" d="M108 134l30 32 56-68" stroke="var(--on)" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g class="fl"><circle cx="40" cy="48" r="10" fill="var(--c2)"/></g>
+    <g class="fl" style="animation-delay:-1.3s"><circle cx="262" cy="218" r="13" fill="var(--c4)"/></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> بعد أن سمع هرقل الأجوبة قال لأبي سفيان: سألتك هل كنتم تتهمونه بالكذب قبل أن يقول ما قال، فذكرت أن لا، فقد أعرف أنه لم يكن ليذر الكذب على الناس ويكذب على الله.</p>
+    <p><span class="t">أسأل:</span> ماذا استنتج هرقل من أن النبي ﷺ لم يكن يكذب على الناس؟ (أنه لا يكذب على الله).</p>
+  </div>
+</div></section>
+
+<!-- 14 هرقل (٥) -->
+<section class="slide" data-n="14" style="--a:var(--c3)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">قصة أبي سفيان مع هرقل (٥)</p>
+    <h2>ماذا قال أبو سفيان بعدها؟</h2>
+    <p class="r">وبعدها، لما روى أبو سفيان القصة، قال:</p>
+    <div class="hd bad r">
+      <p class="tx">فَوَاللَّهِ لَوْلَا الْحَيَاءُ مِنْ أَنْ يَأْثِرُوا عَلَيَّ كَذِبًا لَكَذَبْتُ عَنْهُ</p>
+      <p class="src">قول أبي سفيان، رواه البخاري (٧)</p>
+    </div>
+    <p class="r"><span class="lb">معناه:</span> «يأثروا» أي: يرووا وينقلوا عني. لولا أني أستحي أن يقولوا عني «كذّاب» لكذبت على النبي ﷺ.</p>
+    <p class="lead r"><span class="lb">الفائدة:</span> حتى أبو سفيان وهو كافر يومها كان يستحي أن يعرف الناس عنه الكذب. فكيف بنا ونحن مؤمنون؟</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="درع الحياء وفقاعة كلام">
+    <g class="fl"><path d="M150 14l76 26v60c0 48-34 78-76 94-42-16-76-46-76-94V40z" fill="var(--c5)"/><text x="150" y="124" text-anchor="middle" fill="var(--on)" font-size="34">الحياء</text></g>
+    <g class="fl" style="animation-delay:-1.2s"><rect x="150" y="196" width="130" height="44" rx="16" fill="var(--c3)"/><text x="215" y="224" text-anchor="middle" fill="var(--on)" font-size="18">كذّاب!</text></g>
+    <path d="M150 234L160 224" stroke="none"/>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> وبعد أن روى أبو سفيان القصة قال: «فوالله لولا الحياء من أن يأثروا عليّ كذبًا لكذبت عنه». ومعنى «يأثروا»: يرووا وينقلوا عني.</p>
+    <p><span class="t">الفائدة:</span> الكذب قبيح حتى عند من لا يعرف الإسلام. وإذا كان أبو سفيان منعه الحياء من الناس وهو كافر يومها، فنحن أولى بتركه لأن الله يرانا. وحتى أعداء النبي شهدوا بصدقه: لما سأله هرقل هل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟ قال: لا.</p>
+    <p><span class="t">أسأل:</span> لماذا لم يكذب أبو سفيان؟ (حياءً). وللنقاش: ما الذي يمنعنا نحن؟ الحياء من الناس أم مراقبة الله؟</p>
+  </div>
+</div></section>
+
+<!-- 15 فضل الصدق -->
+<section class="slide" data-n="15" style="--a:var(--c5)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">فضل الصدق</p>
+    <h2>طريقان: الصدق أو الكذب</h2>
+    <p class="muted small">اختر الطريق لتعرف إلى أين يوصل</p>
+    <div class="duo">
+      <button type="button" class="tap big ok" data-toggle="rv15a" aria-expanded="false">✓ طريق الصدق</button>
+      <button type="button" class="tap big no" data-toggle="rv15b" aria-expanded="false">✗ طريق الكذب</button>
+    </div>
+    <div class="rv" id="rv15a"><div class="hd">
+      <h3>طريق الصدق</h3>
+      <p class="tx">إنَّ الصِّدقَ يَهدي إلى البِرِّ، وإنَّ البِرَّ يَهدي إلى الجَنَّةِ، وإنَّ الرَّجُلَ لَيَصدُقُ حتَّى يَكونَ صِدِّيقًا</p>
+      <p class="chain-l">صدق ← برّ ← جنة</p>
+    </div></div>
+    <div class="rv" id="rv15b"><div class="hd bad">
+      <h3>طريق الكذب</h3>
+      <p class="tx">وإنَّ الكَذِبَ يَهدي إلى الفُجورِ، وإنَّ الفُجورَ يَهدي إلى النَّارِ، وإنَّ الرَّجُلَ لَيَكذِبُ حتَّى يُكتَبَ عِندَ اللهِ كَذَّابًا</p>
+      <p class="chain-l" style="color:var(--at)">كذب ← فجور ← نار</p>
+    </div></div>
+    <div class="r">
+      <p class="small muted">متفق عليه: البخاري (٦٠٩٤)، ومسلم (٢٦٠٧)</p>
+      <p><span class="lb">معناه:</span> الصدق يقود صاحبه إلى الخير ثم الجنة، والكذب يقوده إلى الشر ثم النار.</p>
+    </div>
+  </div>
+  <svg class="art" style="max-width:20rem" viewBox="0 0 300 260" role="img" aria-label="طريق يتفرع إلى طريق الصدق وطريق الكذب">
+    <path d="M150 250V170M150 170L70 90M150 170L230 90" stroke="var(--line)" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <path class="dash" d="M150 250V170" stroke="var(--card)" stroke-width="4" fill="none"/>
+    <path class="dash" d="M150 170L230 90" stroke="var(--c5)" stroke-width="5" fill="none"/>
+    <path class="dash" d="M150 170L70 90" stroke="var(--c3)" stroke-width="5" fill="none"/>
+    <g class="fl"><path d="M230 76l-14 18h28z" fill="var(--c5)" transform="translate(0 -22)"/></g>
+    <g class="fl" style="animation-delay:-1s"><path d="M70 76l-14 18h28z" fill="var(--c3)" transform="translate(0 -22)"/></g>
+    <text x="230" y="40" text-anchor="middle" fill="var(--ink)" font-size="17">الصدق</text>
+    <text x="70" y="40" text-anchor="middle" fill="var(--ink)" font-size="17">الكذب</text>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> الحديث يعرض لنا طريقين. الصدق يقود إلى البرّ، أي الخير، ثم إلى الجنة. والكذب يقود إلى الفجور، أي المعصية، ثم إلى النار. ومن يكذب دائمًا يكتب عند الله كذّابًا، ومن يصدق دائمًا يكتب صدّيقًا، حتى لو لم يعرف الناس.</p>
+    <p><span class="t">رواية مسلم:</span> «وإنَّ العبدَ ليتحرَّى الصدقَ حتى يُكتبَ عند اللهِ صِدِّيقًا» — الصدق يحتاج أن نحاول كل يوم.</p>
+    <p><span class="t">أسأل:</span> إلى ماذا يقود الصدق؟ والكذب؟ ماذا يكتب لمن يكذب دائمًا؟ ولمن يصدق دائمًا؟</p>
+  </div>
+</div></section>
+
+<!-- 18 صح أم خطأ (1) -->
+<section class="slide" data-n="18" style="--a:var(--c2)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">نشاط</p>
+    <h2>صحّ أم خطأ؟ <span class="small muted">(١/٣)</span></h2>
+    <div class="qgrid"><div class="qc tfq" data-ans="true" data-why="قال ﷺ: «إنّي لا أقول إلا حقًّا»."><p class="st-q">كان النبي ﷺ يمزح مع أصحابه، لكنه لا يقول في مزاحه إلا حقًّا.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="سُئل ﷺ عن الجبن والبخل فقال: «نعم»، وعن الكذب فقال: «لا»."><p class="st-q">وصف النبي ﷺ المؤمن بأنه قد يكون جبانًا أو بخيلًا، لكنه لا يكون كذّابًا.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="أجاب أبو سفيان: «لا»."><p class="st-q">لما سأل هرقل أبا سفيان: هل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟ أجاب: نعم.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="كان مشركًا يومها."><p class="st-q">كان أبو سفيان مسلمًا يوم سأله هرقل عن النبي ﷺ.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
+    <div class="rowbtn"><button type="button" class="tap rs" data-reset="tf">↻ إعادة</button></div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أدير:</span> أقرأ العبارة، ثم يختار أحد الطلاب «صح» أو «خطأ» على الشاشة، وتظهر النتيجة مع سبب قصير. أسجّل الفائزين للجوائز.</p>
+    <p>١) صحيح: «إني لا أقول إلا حقًّا». ٢) صحيح: نعم في الجبن والبخل، ولا في الكذب. ٣) خطأ: قال أبو سفيان «لا». ٤) خطأ: كان مشركًا يومها.</p>
+  </div>
+</div></section>
+<!-- 19 صح أم خطأ (2) -->
+<section class="slide" data-n="19" style="--a:var(--c2)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">نشاط</p>
+    <h2>صحّ أم خطأ؟ <span class="small muted">(٢/٣)</span></h2>
+    <div class="qgrid"><div class="qc tfq" data-ans="false" data-why="كذبة تجرّ كذبة: نحتاج كذبة أكبر لنغطي على الأولى."><p class="st-q">الكذبة الأولى لا تحتاج بعدها إلى كذبة ثانية.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="جاء ١٠، ثم ٦، ثم ٣، ثم لم يأتِ أحد لما صدق."><p class="st-q">كلما كذب الراعي، قلّ عدد من يأتي من أهل القرية.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="معناه أن الكذبة لا تمتد طويلًا قبل أن تنكشف."><p class="st-q">معنى «حبل الكذب قصير» أن الكذبة تدوم طويلًا قبل أن تنكشف.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="الثقة تضيع بسرعة وترجع ببطء."><p class="st-q">ضاعت ثقة أهل القرية بثلاث كذبات، لكن الراعي احتاج مواقف صدق كثيرة لتعود.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
+    <div class="rowbtn"><button type="button" class="tap rs" data-reset="tf">↻ إعادة</button></div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أدير:</span> أقرأ العبارة، ثم يختار أحد الطلاب «صح» أو «خطأ» على الشاشة، وتظهر النتيجة مع سبب قصير. أسجّل الفائزين للجوائز.</p>
+    <p>٥) خطأ: كذبة تجرّ كذبة. ٦) صحيح: ١٠ ثم ٦ ثم ٣. ٧) خطأ: لا تمتد طويلًا. ٨) صحيح: الثقة تضيع بسرعة وترجع ببطء.</p>
+  </div>
+</div></section>
+<!-- 20 صح أم خطأ (3) -->
+<section class="slide" data-n="20" style="--a:var(--c2)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">نشاط</p>
+    <h2>صحّ أم خطأ؟ <span class="small muted">(٣/٣)</span></h2>
+    <div class="qgrid"><div class="qc tfq" data-ans="false" data-why="آية المنافق ثلاث: إذا حدّث كذب، وإذا وعد أخلف، وإذا اؤتمن خان."><p class="st-q">الكذب من علامات المنافق، أما إخلاف الوعد والخيانة فليسا منها.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="الفجور معناه المعصية، ويهدي إلى النار."><p class="st-q">«الفجور» الذي يهدي إليه الكذب معناه الخير والطاعة.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="الصدق يهدي إلى البرّ أي الخير، والبرّ يهدي إلى الجنة."><p class="st-q">«البرّ» الذي يهدي إليه الصدق معناه الخير.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="قال: «لم يكن ليذر الكذب على الناس ويكذب على الله»."><p class="st-q">استنتج هرقل أن من لا يكذب على الناس لا يكذب على الله.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
+    <div class="rowbtn"><button type="button" class="tap rs" data-reset="tf">↻ إعادة</button></div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أدير:</span> أقرأ العبارة، ثم يختار أحد الطلاب «صح» أو «خطأ» على الشاشة، وتظهر النتيجة مع سبب قصير. أسجّل الفائزين للجوائز.</p>
+    <p>٩) خطأ: العلامات: الكذب وإخلاف الوعد والخيانة. ١٠) خطأ: الفجور المعصية. ١١) صحيح: البرّ الخير. ١٢) صحيح: استنتاج هرقل.</p>
+  </div>
+</div></section>
+<!-- 21 ماذا تفعل لو -->
+<section class="slide" data-n="21" style="--a:var(--c1)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">نشاط</p>
+    <h2>وش تسوي لو...؟</h2>
+    <div class="qgrid three"><div class="qc mq" data-c="1"><p class="st-q">سألك المشرف: «تسنّنت ولا لا؟» وأنت ما تسنّنت. وش تسوي؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">أقول: «تسنّنت»</button><button type="button" class="tap opt" data-i="1">أقول: «ما تسنّنت»</button><button type="button" class="tap opt" data-i="2">أغيّر الموضوع</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="2"><p class="st-q">ضربت زميلك وسألك المعلم: «هل ضربته؟» وش تسوي؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">أقول: «ما ضربته»</button><button type="button" class="tap opt" data-i="1">أقول: «هو اللي بدأ»</button><button type="button" class="tap opt" data-i="2">أقول: «ضربته، وأعتذر»</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="2"><p class="st-q">أخطأت وأنت خائف. فالأفضل أن…</p><div class="mopts"><button type="button" class="tap opt" data-i="0">تخترع عذرًا</button><button type="button" class="tap opt" data-i="1">تنكر</button><button type="button" class="tap opt" data-i="2">تصدق وتعتذر</button></div><p class="fb" hidden></p></div></div>
+  </div>
+  <svg class="art" style="max-width:20rem" viewBox="0 0 300 260" role="img" aria-label="شاب يفكر بخيارات">
+    <ellipse cx="150" cy="244" rx="110" ry="9" fill="var(--line)"/>
+    <g class="ch" data-o='{"x": 150, "y": 246, "s": 0.66, "k": "kid", "st": "raz", "mood": "confused", "pose": "think", "sk": "#EBBE92"}'></g>
+    <g class="fl"><circle cx="52" cy="62" r="26" fill="var(--c4)"/><text x="52" y="74" text-anchor="middle" fill="var(--on)" font-size="32">؟</text></g>
+    <g class="fl" style="animation-delay:-1s"><circle cx="150" cy="34" r="26" fill="var(--c2)"/><text x="150" y="46" text-anchor="middle" fill="#0B1220" font-size="32">؟</text></g>
+    <g class="fl" style="animation-delay:-2s"><circle cx="248" cy="62" r="26" fill="var(--c3)"/><text x="248" y="74" text-anchor="middle" fill="var(--on)" font-size="32">؟</text></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أدير:</span> أقرأ الموقف، أسمع من الطلاب، ثم أظهر الجواب. الموقف الأول هو موقف بداية الدرس، فأرجع إليه. الأجوبة: ما تسنّنت — ضربته وأعتذر — تصدق وتعتذر.</p>
+    <p><span class="t">بدائل الكذب من أوراقي:</span> نقول الحقيقة بأدب («آسف، قصّرت» أو «آسف، نسيت»)، فالعذر الكاذب يضيف ذنبًا فوق الخطأ. ونسكت: «مَن كانَ يؤمنُ باللهِ واليومِ الآخرِ فليقُلْ خيرًا أو ليصمُتْ» (متفق عليه). ونعترف ونعتذر. ولا نعد إلا بما نقدر عليه.</p>
+    <p><span class="t">أسأل:</span> اذكروا ثلاثة بدائل للكذب.</p>
+  </div>
+</div></section>
+<!-- 22 أسئلة اختيار (1) -->
+<section class="slide" data-n="22" data-id="mcq1" style="--a:var(--c4)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">مسابقة</p>
+    <h2>اختر الإجابة الصحيحة <span class="small muted">(١/٣)</span></h2>
+    <div class="qgrid three"><div class="qc mq" data-c="0"><p class="st-q">أي ترتيب صحيح لطريق الكذب كما في الحديث؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">كذب ← فجور ← نار</button><button type="button" class="tap opt" data-i="1">كذب ← برّ ← جنة</button><button type="button" class="tap opt" data-i="2">كذب ← فجور ← جنة</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">وش منع أبا سفيان من الكذب على هرقل؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">الخوف من هرقل</button><button type="button" class="tap opt" data-i="1">الحياء من أن يقولوا عنه كذّاب</button><button type="button" class="tap opt" data-i="2">حبّه للنبي ﷺ</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">كم مرة كذب الراعي قبل أن يأتي الذئب فعلًا؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">مرتين</button><button type="button" class="tap opt" data-i="1">ثلاث مرات</button><button type="button" class="tap opt" data-i="2">خمس مرات</button></div><p class="fb" hidden></p></div></div>
+    <div class="rowbtn"><button type="button" class="tap rs" data-reset="mcq">↻ إعادة من البداية</button></div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أدير:</span> أقرأ السؤال، وأترك الطلاب يتشاورون، ثم يختار أحدهم. إذا أخطأ يتلوّن الخيار الصحيح باللون الأخضر. زر «إعادة» يرجّع كل الأسئلة من البداية.</p>
+    <p>الأجوبة: كذب ← فجور ← نار — الحياء من أن يقولوا عنه كذّاب — ثلاث مرات.</p>
+  </div>
+</div></section>
+<!-- 23 أسئلة اختيار (2) -->
+<section class="slide" data-n="23" data-id="mcq2" style="--a:var(--c4)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">مسابقة</p>
+    <h2>اختر الإجابة الصحيحة <span class="small muted">(٢/٣)</span></h2>
+    <div class="qgrid three"><div class="qc mq" data-c="0"><p class="st-q">لماذا جعل هرقل أصحاب أبي سفيان خلف ظهره؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">ليكذّبوه إن كذب</button><button type="button" class="tap opt" data-i="1">ليحموه من الناس</button><button type="button" class="tap opt" data-i="2">ليعينوه على الجواب</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">ماذا حصل لما صرخ الراعي بصدق: «الذئب!»؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">جاء أهل القرية فورًا</button><button type="button" class="tap opt" data-i="1">لم يصدّقه أحد</button><button type="button" class="tap opt" data-i="2">ضحكوا وساعدوه</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">في قصة الكذبات الثلاث، ما الذي اضطر الطالب إلى فعله في النهاية؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">الحلف بالله وهو كاذب</button><button type="button" class="tap opt" data-i="1">الاعتذار</button><button type="button" class="tap opt" data-i="2">السكوت</button></div><p class="fb" hidden></p></div></div>
+    <div class="rowbtn"><button type="button" class="tap rs" data-reset="mcq">↻ إعادة من البداية</button></div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أدير:</span> أقرأ السؤال، وأترك الطلاب يتشاورون، ثم يختار أحدهم. إذا أخطأ يتلوّن الخيار الصحيح باللون الأخضر. زر «إعادة» يرجّع كل الأسئلة من البداية.</p>
+    <p>الأجوبة: ليكذّبوه إن كذب — لم يصدّقه أحد — الحلف بالله وهو كاذب.</p>
+  </div>
+</div></section>
+<!-- 24 أسئلة اختيار (3) -->
+<section class="slide" data-n="24" data-id="mcq3" style="--a:var(--c4)"><div class="in one">
+  <div class="col">
+    <p class="eyebrow">مسابقة</p>
+    <h2>اختر الإجابة الصحيحة <span class="small muted">(٣/٣)</span></h2>
+    <div class="qgrid three"><div class="qc mq" data-c="1"><p class="st-q">كم علامة للمنافق ذكرت في الحديث؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">اثنتان</button><button type="button" class="tap opt" data-i="1">ثلاث</button><button type="button" class="tap opt" data-i="2">أربع</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">ما معنى «آية» في قوله ﷺ: «آية المنافق ثلاث»؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">علامة</button><button type="button" class="tap opt" data-i="1">عقوبة</button><button type="button" class="tap opt" data-i="2">اسم</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">كيف يسترجع الراعي ثقة أهل القرية؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">بمواقف صدق كثيرة</button><button type="button" class="tap opt" data-i="1">بكلمة واحدة</button><button type="button" class="tap opt" data-i="2">لا ترجع أبدًا</button></div><p class="fb" hidden></p></div></div>
+    <div class="rowbtn"><button type="button" class="tap rs" data-reset="mcq">↻ إعادة من البداية</button></div>
+  </div>
+  <div class="nt" hidden>
+    <p><span class="t">أدير:</span> أقرأ السؤال، وأترك الطلاب يتشاورون، ثم يختار أحدهم. إذا أخطأ يتلوّن الخيار الصحيح باللون الأخضر. زر «إعادة» يرجّع كل الأسئلة من البداية.</p>
+    <p>الأجوبة: ثلاث — علامة — بمواقف صدق كثيرة.</p>
+  </div>
+</div></section>
+<!-- 18 الخلاصة -->
+<section class="slide" data-n="18" style="--a:var(--c2)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">الخلاصة</p>
+    <h2>ماذا تعلّمنا؟</h2>
+    <p class="sum r"><i>١</i>المؤمن ممكن يكون بخيلًا، وممكن يكون جبانًا، لكن مستحيل يكون كذّابًا.</p>
+    <p class="sum r"><i>٢</i>الصدق يقود إلى الخير، والكذب يضيّع ثقة الناس.</p>
+    <p class="sum r"><i>٣</i>إذا أخطأنا: نصدق ونعتذر.</p>
+  </div>
+  <svg class="art" style="max-width:20rem" viewBox="0 0 300 260" role="img" aria-label="ثلاث نجوم">
+    <g class="fl"><path d="M150 18l24 52 56 7-41 38 11 56-50-28-50 28 11-56-41-38 56-7z" fill="var(--c2)"/></g>
+    <g class="fl" style="animation-delay:-1s"><circle cx="48" cy="190" r="26" fill="var(--c1)"/><text x="48" y="200" text-anchor="middle" fill="var(--on)" font-size="28">٢</text></g>
+    <g class="fl" style="animation-delay:-2s"><circle cx="252" cy="190" r="26" fill="var(--c4)"/><text x="252" y="200" text-anchor="middle" fill="var(--on)" font-size="28">٣</text></g>
+    <text x="150" y="112" text-anchor="middle" fill="#0B1220" font-size="40">١</text>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> نراجع ثلاث نقاط: المؤمن ممكن يكون بخيلًا أو جبانًا لكن مستحيل يكون كذّابًا، الصدق يقود إلى الخير والكذب يضيّع الثقة، وإذا أخطأنا نصدق ونعتذر.</p>
+    <p><span class="t">أسئلة ختامية:</span> أكمل: «إن الصدق يهدي إلى ...» (البرّ). ما اسم من يصدق دائمًا عند الله؟ (صدّيق). ما الفرق بين المزاح والكذب؟ وش صار للراعي لما جاء الذئب فعلًا؟ ما أول شيء تسويه لو أخطأت وأنت خائف؟ (أصدق وأعتذر). ثم أعلن الفائزين وأوزع الجوائز.</p>
+  </div>
+</div></section>
+
+<!-- 19 العهد -->
+<section class="slide" data-n="19" style="--a:var(--c3)"><div class="in">
+  <div class="col">
+    <p class="eyebrow">عهد وعزيمة</p>
+    <div class="hd r">
+      <p class="tx" style="font-size:1.3em">يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ</p>
+      <p class="src">سورة التوبة، الآية ١١٩ — أي: كونوا مع الصادقين.</p>
+    </div>
+    <p class="slogan r">أعاهد الله أن أكون صادقًا في قولي وفعلي، ولو كلّفني الصدق ما كلّفني.</p>
+  </div>
+  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="شمس تشرق فوق الأفق">
+    <g class="sp" style="transform-origin:150px 170px"><g stroke="var(--c2)" stroke-width="7" stroke-linecap="round">
+      <line x1="150" y1="70" x2="150" y2="50"/><line x1="150" y1="70" x2="150" y2="50" transform="rotate(30 150 170)"/><line x1="150" y1="70" x2="150" y2="50" transform="rotate(60 150 170)"/><line x1="150" y1="70" x2="150" y2="50" transform="rotate(90 150 170)"/><line x1="150" y1="70" x2="150" y2="50" transform="rotate(-30 150 170)"/><line x1="150" y1="70" x2="150" y2="50" transform="rotate(-60 150 170)"/><line x1="150" y1="70" x2="150" y2="50" transform="rotate(-90 150 170)"/>
+    </g></g>
+    <g class="pl"><circle cx="150" cy="170" r="62" fill="var(--c2)"/></g>
+    <rect x="0" y="170" width="300" height="90" fill="var(--bg)"/>
+    <path d="M10 172H290" stroke="var(--c1)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M40 200H260M70 224H230" stroke="var(--c1)" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <g class="fl"><path d="M52 60l5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1z" fill="var(--c4)"/></g>
+    <g class="fl" style="animation-delay:-1.5s"><path d="M248 44l4 8 9 1-6 6 2 9-9-4-8 4 2-9-6-6 9-1z" fill="var(--c3)"/></g>
+  </svg>
+  <div class="nt" hidden>
+    <p><span class="t">أقول:</span> ختام درسنا عهد بيننا وبين الله. نقول معًا: «أعاهد الله أن أكون صادقًا في قولي وفعلي، ولو كلّفني الصدق ما كلّفني».</p>
+    <p><span class="t">أسأل:</span> من يعاهد الله أن يصدق هذا الأسبوع؟ ما أول موقف ستكون فيه صادقًا؟</p>
+    <p><span class="t">أختم بالدعاء:</span> اللهم اجعلنا من الصادقين، وطهّر ألسنتنا من الكذب، وقلوبنا من النفاق.</p>
+  </div>
+</div></section>
+
+</main>
+
+<aside class="np" id="np" hidden aria-label="ملاحظات المقدّم"></aside>
+
+<nav class="bar" aria-label="التحكم">
+  <span class="hint">للتنقل: السابق والتالي أو مفاتيح الأسهم</span>
+  <span class="ctl">
+    <button type="button" id="bBack">السابق</button>
+    <span class="cnt" id="cnt"></span>
+    <button type="button" id="bNext">التالي</button>
+  </span>
+  <span class="ctl">
+    <button type="button" id="bNotes" aria-pressed="false">ملاحظات</button>
+    <button type="button" id="bFull">ملء الشاشة</button>
+  </span>
+</nav>
+
+<script>
+(function(){
+
+  function r1(n){return Math.round(n*10)/10;}
+  function mitt(p,q,sk){
+    var ang=Math.atan2(q[1]-p[1],q[0]-p[0])*180/Math.PI-90,side=q[0]<50?1:-1;
+    return '<g transform="translate('+q[0]+' '+q[1]+') rotate('+r1(ang)+')"><rect x="-4.4" y="-1" width="8.8" height="12" rx="4.2" fill="'+sk+'"/><ellipse cx="'+(side*4.6)+'" cy="4" rx="2.1" ry="4" fill="'+sk+'" transform="rotate('+(side*-20)+' '+(side*4.6)+' 4)"/></g>';
+  }
+  function chr(o){
+    var ad=o.k==='adult',sk=o.sk||'#E8B88C',f=o.fl?-1:1;
+    var sx=(o.s||1)*(ad?1.08:1),sy=(o.s||1)*(ad?1.18:1);
+    var TH='#FFFFFF',TS='#E3E8F2',hrx=ad?13:14.5,hry=ad?15:16.5;
+    var out='<ellipse cx="50" cy="199" rx="40" ry="4.5" fill="rgba(20,30,50,.18)"/><ellipse cx="38" cy="198" rx="7" ry="2.6" fill="#4A3426"/><ellipse cx="62" cy="198" rx="7" ry="2.6" fill="#4A3426"/>';
+    out+='<rect x="44.5" y="58" width="11" height="18" fill="'+sk+'"/>';
+    var T='M30 84Q32 74 50 72Q68 74 70 84L79 196Q50 201 21 196Z';
+    out+='<path d="'+T+'" fill="'+TH+'"/><path d="M50 72Q68 74 70 84L79 196Q64 199 50 199Z" fill="'+TS+'"/>';
+    out+='<path d="M43.5 73L50 85L56.5 73" fill="none" stroke="#C9D1E1" stroke-width="1.5" stroke-linejoin="round"/><path d="M50 85V150" stroke="#D5DBE8" stroke-width="1.2"/>';
+    var P={down:[[[31,86],[26,124],[25,146]],[[69,86],[74,124],[75,146]]],
+      point:[[[31,86],[26,124],[25,146]],[[69,86],[88,98],[102,80]]],
+      shrug:[[[31,86],[15,112],[18,92]],[[69,86],[85,112],[82,92]]],
+      think:[[[31,86],[26,124],[25,146]],[[69,86],[82,116],[58,76]]],
+      cross:[[[31,92],[46,118],[70,110]],[[69,92],[54,118],[30,110]]],
+      wave:[[[31,86],[26,124],[25,146]],[[69,86],[90,86],[93,60]]]}[o.pose||'down'];
+    P.forEach(function(a,i){
+      var pts=a.map(function(p){return p.join(',');}).join(' ');
+      out+='<polyline points="'+pts+'" fill="none" stroke="'+(i?TS:'#EEF1F8')+'" stroke-width="14.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="'+pts+'" fill="none" stroke="'+(i?'#F4F6FB':TH)+'" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/>';
+    });
+    P.forEach(function(a){out+=mitt(a[a.length-2],a[a.length-1],sk);});
+    out+='<ellipse cx="'+(50-hrx)+'" cy="52" rx="2.6" ry="4" fill="'+sk+'"/><ellipse cx="'+(50+hrx)+'" cy="52" rx="2.6" ry="4" fill="'+sk+'"/><ellipse cx="50" cy="48" rx="'+hrx+'" ry="'+hry+'" fill="'+sk+'"/>';
+    out+='<path d="M'+(50-hrx+1)+' 50Q'+(50-hrx+3)+' 63 50 64Q'+(50+hrx-3)+' 63 '+(50+hrx-1)+' 50Q'+(50+hrx-4)+' 58 50 58Q'+(50-hrx+4)+' 58 '+(50-hrx+1)+' 50Z" fill="rgba(120,60,20,.10)"/>';
+    if(o.bd){var bc=o.bd==='gray'?'#5C5E66':'#16181D';
+      out+='<path d="M'+(50-hrx)+' 50Q'+(50-hrx+1)+' 72 50 74Q'+(50+hrx-1)+' 72 '+(50+hrx)+' 50Q'+(50+hrx-3)+' 60 50 60Q'+(50-hrx+3)+' 60 '+(50-hrx)+' 50Z" fill="'+bc+'"/>';}
+    if(o.hd==='hair'){out+='<path d="M'+(50-hrx-.5)+' 46Q'+(50-hrx)+' 28 50 27Q'+(50+hrx)+' 28 '+(50+hrx+.5)+' 46Q'+(50+hrx-3)+' 37 50 36Q'+(50-hrx+3)+' 37 '+(50-hrx-.5)+' 46Z" fill="#1B1B1F"/>';}
+    else{out+='<path d="M'+(50-hrx-.5)+' 43Q'+(50-hrx)+' 28 50 27Q'+(50+hrx)+' 28 '+(50+hrx+.5)+' 43Q50 37 '+(50-hrx-.5)+' 43Z" fill="#FFFFFF" stroke="#CBD3E3" stroke-width="1"/><path d="M'+(50-hrx+3)+' 36Q50 31 '+(50+hrx-3)+' 36" fill="none" stroke="#DDE3EF" stroke-width="1.2" stroke-dasharray="2 2.6"/>';}
+    return '<g transform="translate('+o.x+' '+o.y+') scale('+(f*sx)+' '+sy+') translate(-50 -200)"><g class="br">'+out+'</g></g>';
+  }
+  function drawCh(g){try{g.innerHTML=chr(g._o);}catch(e){}}
+  [].forEach.call(document.querySelectorAll('.ch'),function(g){try{g._o=JSON.parse(g.getAttribute('data-o'));drawCh(g);}catch(e){}});
+  function redraw(g,patch){if(!g)return;for(var k in patch){g._o[k]=patch[k];}drawCh(g);}
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var np=document.getElementById('np'), cnt=document.getElementById('cnt'), pg=document.getElementById('pg');
+  var nf=new Intl.NumberFormat('ar-EG');
+  var si=0, st=0;
+  function steps(i){return slides[i].querySelectorAll('.r');}
+  function fromHash(){var m=/^#s(\d+)$/.exec(location.hash);if(m){var n=parseInt(m[1],10)-1;if(n>=0&&n<slides.length){return n;}}return 0;}
+  function render(){
+    slides.forEach(function(s,i){
+      s.classList.toggle('cur',i===si);
+      if(i===si){s.removeAttribute('inert');s.scrollTop=0;}else{s.setAttribute('inert','');}
+    });
+    steps(si).forEach(function(e,k){e.classList.toggle('on',k<st);});
+    cnt.textContent=nf.format(si+1)+' / '+nf.format(slides.length);
+    pg.style.width=((si+1)/slides.length*100)+'%';
+    var nt=slides[si].querySelector('.nt');
+    np.innerHTML=nt?nt.innerHTML:'';
+    try{history.replaceState(null,'','#s'+(si+1));}catch(e){}
+  }
+  function next(){
+    var n=steps(si).length;
+    if(st<n){st++;}
+    else if(si<slides.length-1){si++;st=0;}
+    render();
+  }
+  function prev(){
+    if(st>0){st--;}
+    else if(si>0){si--;st=steps(si).length;}
+    render();
+  }
+  function setOpen(el,open){el.classList.toggle('open',open);if(open){el.removeAttribute('inert');}else{el.setAttribute('inert','');}}
+  [].forEach.call(document.querySelectorAll('.rv'),function(el){el.setAttribute('inert','');});
+  function gateCheck(q){
+    var g=q.getAttribute('data-gate');
+    if(g){var el=document.getElementById(g);if(el){setOpen(el,true);}}
+    var sl=q.closest('.slide');
+    var sg=sl.getAttribute('data-gate');
+    if(sg){var all=[].every.call(sl.querySelectorAll('.tfq,.mq'),function(x){return x.dataset.done;});if(all){setOpen(document.getElementById(sg),true);}}
+    var sg2=sl.getAttribute('data-gate2');
+    if(sg2){var all2=[].every.call(sl.querySelectorAll('.tfq,.mq'),function(x){return x.dataset.done;});if(all2){setOpen(document.getElementById(sg2),true);}}
+  }
+  function resetTF(slide){
+    [].forEach.call(slide.querySelectorAll('.rv'),function(r){setOpen(r,false);});
+    [].forEach.call(slide.querySelectorAll('.tfq'),function(q){
+      delete q.dataset.done;q.classList.remove('ok','no');
+      q.querySelector('.fb').hidden=true;
+      [].forEach.call(q.querySelectorAll('.opt'),function(b){b.classList.remove('sel-ok','sel-no');b.removeAttribute('aria-disabled');});
+    });
+  }
+  function resetMCQ(){
+    [].forEach.call(document.querySelectorAll('.slide[data-id^="mcq"] .rv'),function(r){setOpen(r,false);});
+    [].forEach.call(document.querySelectorAll('.mq'),function(q){
+      delete q.dataset.done;q.classList.remove('ok','no');
+      q.querySelector('.fb').hidden=true;
+      [].forEach.call(q.querySelectorAll('.opt'),function(b){b.classList.remove('sel-ok','sel-no','right');b.removeAttribute('aria-disabled');});
+    });
+  }
+  function handleTap(t){
+    if(t.hasAttribute('data-toggle')){
+      var el=document.getElementById(t.getAttribute('data-toggle'));
+      var open=!el.classList.contains('open');
+      setOpen(el,open);t.setAttribute('aria-expanded',String(open));
+    }else if(t.hasAttribute('data-flip')){
+      t.classList.toggle('shown');
+    }else if(t.closest('.tfq')&&t.classList.contains('opt')){
+      var q=t.closest('.tfq');if(q.dataset.done){return;}
+      q.dataset.done='1';
+      var right=(t.dataset.v===q.dataset.ans);
+      q.classList.add(right?'ok':'no');t.classList.add(right?'sel-ok':'sel-no');
+      [].forEach.call(q.querySelectorAll('.opt'),function(b){b.setAttribute('aria-disabled','true');});
+      var fb=q.querySelector('.fb');fb.hidden=false;
+      fb.innerHTML=(right?'<span class="b ok">✓ إجابتك صحيحة</span>':'<span class="b no">✗ إجابتك خاطئة</span>')+q.dataset.why;
+      gateCheck(q);
+    }else if(t.closest('.mq')&&t.classList.contains('opt')){
+      var m=t.closest('.mq');if(m.dataset.done){return;}
+      m.dataset.done='1';
+      var c=parseInt(m.dataset.c,10),i=parseInt(t.dataset.i,10),opts=m.querySelectorAll('.opt');
+      [].forEach.call(opts,function(b){b.setAttribute('aria-disabled','true');});
+      var f=m.querySelector('.fb');f.hidden=false;
+      if(i===c){m.classList.add('ok');t.classList.add('sel-ok');f.innerHTML='<span class="b ok">✓ صحيح</span>أحسنت!';}
+      else{m.classList.add('no');t.classList.add('sel-no');opts[c].classList.add('right');f.innerHTML='<span class="b no">✗ غلط</span>الجواب الصحيح: '+opts[c].textContent;}
+      gateCheck(m);
+    }else if(t.hasAttribute('data-sh')){
+      shAct(t.getAttribute('data-sh'));
+    }else if(t.hasAttribute('data-reset')){
+      if(t.getAttribute('data-reset')==='tf'){resetTF(t.closest('.slide'));}
+      else{resetMCQ();for(var k=0;k<slides.length;k++){if(slides[k].getAttribute('data-id')==='mcq1'){si=k;st=0;render();break;}}}
+    }
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('.tap');
+    if(t){handleTap(t);}
+  });
+  document.getElementById('bNext').addEventListener('click',next);
+  document.getElementById('bBack').addEventListener('click',prev);
+  var bN=document.getElementById('bNotes');
+  function toggleNotes(){np.hidden=!np.hidden;bN.setAttribute('aria-pressed',String(!np.hidden));}
+  bN.addEventListener('click',toggleNotes);
+  function full(){
+    try{
+      if(document.fullscreenElement){document.exitFullscreen();}
+      else if(document.documentElement.requestFullscreen){document.documentElement.requestFullscreen().catch(function(){});}
+    }catch(e){}
+  }
+  document.getElementById('bFull').addEventListener('click',full);
+  document.addEventListener('keydown',function(e){
+    var k=e.key;
+    if(k==='ArrowLeft'||k==='ArrowDown'){e.preventDefault();next();}
+    else if(k==='ArrowRight'||k==='ArrowUp'){e.preventDefault();prev();}
+    else if(k==='Home'){si=0;st=0;render();}
+    else if(k==='End'){si=slides.length-1;st=steps(si).length;render();}
+    else if(k==='n'||k==='N'||k==='ن'){toggleNotes();}
+    else if(k==='f'||k==='F'||k==='ف'){full();}
+  });
+  window.addEventListener('hashchange',function(){var n=fromHash();if(n!==si){si=n;st=0;render();}});
+
+  /* ===== مشهد الراعي ===== */
+  var shE={fill:document.getElementById('shFill'),pct:document.getElementById('shPct'),nar:document.getElementById('shNar'),ch:document.getElementById('shChoices'),wolf:document.getElementById('shWolf'),
+    sheep:[].slice.call(document.querySelectorAll('#shScene .sheep')),shep:document.getElementById('shC0'),
+    w:[0,1,2,3,4,5,6,7,8,9].map(function(i){return document.getElementById('shW'+i);})};
+  var sh={t:100,lies:0,r:0,pre:'',near:0};
+  var A_TXT=['الراعي مع غنمه في المرعى البعيد، والجو هادئ وهو ملّان. وش يسوي؟','بعد أيام ملّ الراعي من جديد. وش يسوي؟','وبعد أيام ثالثة، يريد أن يتسلّى مرة ثانية. وش يسوي؟'];
+  var R_TXT=['سأله أحد أهل القرية: «كم عدد غنمك؟»','سألوه: «وين المرعى الأخضر؟»','سأله جاره: «هل سقيت الغنم اليوم؟»','طلب منه رجل أن يخبره عن طريق السوق.','سألوه: «لماذا تأخرت أمس؟»','قال له أحدهم: «هل رأيت الذئب اليوم؟»','سأله أحدهم عن سعر الصوف.','فقد الراعي خروفًا، وسأله صاحب الغنم عنه.','سألوه عن سبب قلة الحليب.','جاءه رجل غريب يسأل عن الطريق.'];
+  function arn(n){return nf.format(Math.round(n))+'٪';}
+  function shMeter(old){
+    var down=sh.t<old;
+    shE.fill.style.transition='width '+(down?'.45s':'2.6s')+' ease,background .6s';
+    shE.fill.style.width=sh.t+'%';shE.fill.style.setProperty('--t',sh.t);shE.pct.textContent=arn(sh.t);
+  }
+  function shWalk(n){
+    shE.w.forEach(function(w,i){
+      var go=i<n,was=i<sh.near;
+      if(go!==was){
+        w.style.transform=go?'translate('+w.getAttribute('data-dx')+'px,'+w.getAttribute('data-dy')+'px)':'translate(0,0)';
+        w.classList.add('walk');(function(x){setTimeout(function(){x.classList.remove('walk');},2300);})(w);
+      }
+    });
+    sh.near=n;
+  }
+  function shBtns(list){
+    shE.ch.innerHTML='';
+    list.forEach(function(b){var x=document.createElement('button');x.type='button';x.className='tap big neu one';x.setAttribute('data-sh',b.a);x.textContent=b.t;shE.ch.appendChild(x);});
+  }
+  function shBtns2(list){
+    shE.ch.innerHTML='';
+    list.forEach(function(b){var x=document.createElement('button');x.type='button';x.className='tap big neu';x.setAttribute('data-sh',b.a);x.textContent=b.t;shE.ch.appendChild(x);});
+  }
+  function shSay(h){shE.nar.innerHTML=h;}
+  function shStartA(){
+    shSay(A_TXT[Math.min(sh.lies,2)]);
+    shBtns2([{a:'truthA',t:'يبقى هادئًا مع غنمه (صدق)'},{a:'lieA',t:'يصرخ: «الذئب! الذئب!» وهو يكذب (كذب)'}]);
+  }
+  function shStartR(){
+    var q=R_TXT[sh.r%R_TXT.length];
+    shSay(sh.pre+q);sh.pre='';
+    shBtns2([{a:'truthR',t:'يصدق'},{a:'lieR',t:'يكذب'}]);
+  }
+  function shGather(on){shE.sheep.forEach(function(x){x.classList.toggle('scatter',!on);});}
+  var shTok=0;
+  function shRestore(){
+    shTok++;
+    shE.sheep.forEach(function(x){x.classList.remove('eaten');});
+    for(var i=0;i<12;i++){document.getElementById('shBl'+i).classList.remove('on');}
+    shE.wolf.style.transform='translate(222px,224px)';
+  }
+  function shEat(){
+    var tok=++shTok,pos=shE.sheep.map(function(x,i){var m=/translate\(([\d.]+) ([\d.]+)\)/.exec(x.getAttribute('transform'));return{i:i,x:+m[1],y:+m[2]};});
+    pos.sort(function(a,b){return a.x-b.x;});
+    pos.forEach(function(p,k){
+      setTimeout(function(){if(tok!==shTok)return;shE.wolf.style.transform='translate('+(p.x-26)+'px,'+(p.y+3)+'px)';},k*950);
+      setTimeout(function(){if(tok!==shTok)return;shE.sheep[p.i].classList.add('eaten');document.getElementById('shBl'+p.i).classList.add('on');},k*950+620);
+    });
+    setTimeout(function(){if(tok!==shTok)return;
+      shSay('<b>جاء الذئب فعلًا!</b> صرخ الراعي بصدق: «الذئب! الذئب!» لكن لم يصدّقه أحد، ولم يأتِ أحد... <b>وأكل الذئب الغنم كلها حتى لم يبقَ منها شيء.</b>');
+      shBtns([{a:'toRec',t:'هل ترجع الثقة؟'}]);
+    },pos.length*950+700);
+  }
+  function shReset(){
+    shRestore();
+    var old=sh.t;sh.t=100;sh.lies=0;sh.r=0;sh.pre='';
+    shE.wolf.classList.remove('on');shGather(true);shWalk(0);
+    redraw(shE.shep,{pose:'down'});shMeter(old);shStartA();
+  }
+  function shAct(a){
+    var old=sh.t;
+    if(a==='reset'){shReset();return;}
+    if(a==='truthA'){shSay('الراعي هادئ وصادق، وبقيت ثقة أهل القرية كاملة. جرّب خيار الكذب لتعرف ماذا يحدث.');return;}
+    if(a==='lieA'){
+      var n=Math.floor(sh.t/10);sh.lies++;sh.t=Math.max(0,sh.t-35);shMeter(old);
+      redraw(shE.shep,{pose:'wave'});shWalk(n);
+      if(sh.lies===1){shSay('<b>مشى أهل القرية مسافة طويلة</b>، جاء منهم '+nf.format(n)+' وتركوا أعمالهم... ولم يجدوا ذئبًا! <b>ونزلت ثقتهم به بسرعة</b>.');}
+      else if(sh.lies===2){shSay('جاء هذه المرة '+nf.format(n)+' فقط، متعبين ومنزعجين، ولا ذئب! <b>نزلت الثقة أكثر.</b>');}
+      else{shSay('جاء '+nf.format(n)+' فقط، بوجوه غاضبة. <b>نزلت الثقة إلى أقل مستوى</b> بثلاث كذبات فقط.');}
+      shBtns(sh.lies<3?[{a:'again',t:'موقف جديد'}]:[{a:'wolf',t:'وبعد ذلك؟'}]);return;
+    }
+    if(a==='again'){shWalk(0);redraw(shE.shep,{pose:'down'});shStartA();return;}
+    if(a==='wolf'){
+      shWalk(0);shE.wolf.classList.add('on');redraw(shE.shep,{pose:'wave'});
+      shSay('<b>جاء الذئب فعلًا!</b> صرخ الراعي بصدق: «الذئب! الذئب!» لكن لم يصدّقه أحد، ولم يأتِ أحد...');
+      shBtns([]);shEat();return;
+    }
+    if(a==='toRec'){
+      shRestore();shE.wolf.classList.remove('on');shGather(true);redraw(shE.shep,{pose:'down'});
+      sh.r=0;sh.pre='قرر الراعي أن يصدق، وعاد إلى المرعى بغنم جديدة. اختر ماذا يفعل في كل موقف، وشاهد كيف ترجع الثقة.<br>';shStartR();return;
+    }
+    if(a==='truthR'||a==='lieR'){
+      var truth=a==='truthR';sh.r++;
+      sh.t=truth?Math.min(100,sh.t+10):Math.max(0,sh.t-35);shMeter(old);
+      shWalk(Math.floor(sh.t/10));
+      if(sh.t>=100){shSay('<b>رجعت الثقة كاملة</b> بعد مواقف كثيرة من الصدق، بينما ضاعت بثلاث كذبات فقط!<br>الثقة تضيع بسرعة وترجع ببطء.');shBtns([{a:'reset',t:'إعادة المشهد'}]);return;}
+      sh.pre=truth?'<b>صدق الراعي</b>، وزادت الثقة قليلًا... لكن الطريق طويل.<br>':'<b>كذب الراعي مرة واحدة</b>، فنزلت الثقة بسرعة!<br>';
+      shStartR();return;
+    }
+  }
+  shStartA();
+  si=fromHash();
+  render();
+})();
+</script>
+
+</body>
+</html>
