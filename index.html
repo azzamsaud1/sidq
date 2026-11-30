@@ -860,6 +860,7 @@ p{margin:0}
   </span>
   <span class="ctl">
     <button type="button" id="bNotes" aria-pressed="false">ملاحظات</button>
+    <button type="button" id="bTheme">الوضع النهاري</button>
     <button type="button" id="bFull">ملء الشاشة</button>
   </span>
 </nav>
@@ -1007,6 +1008,17 @@ p{margin:0}
     }catch(e){}
   }
   document.getElementById('bFull').addEventListener('click',full);
+  var bT=document.getElementById('bTheme'),root=document.documentElement;
+  function isDark(){var t=root.getAttribute('data-theme');if(t)return t==='dark';return !(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches);}
+  function themeLabel(){bT.textContent=isDark()?'الوضع النهاري':'الوضع الليلي';}
+  try{var sv=localStorage.getItem('sidq-theme');if(sv==='dark'||sv==='light')root.setAttribute('data-theme',sv);}catch(e){}
+  themeLabel();
+  bT.addEventListener('click',function(){
+    var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);
+    try{localStorage.setItem('sidq-theme',n);}catch(e){}
+    themeLabel();
+  });
+
   document.addEventListener('keydown',function(e){
     var k=e.key;
     if(k==='ArrowLeft'||k==='ArrowDown'){e.preventDefault();next();}
