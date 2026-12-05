@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>الصدق وآفات الكذب</title>
+<title>آفات الكذب</title>
 <style>[hidden]{display:none!important}html,body{margin:0}</style>
 </head>
 <body>
@@ -207,6 +207,30 @@ p{margin:0}
 .wolf{transition:opacity .6s,transform .22s ease}
 @media (max-width:820px){.shgrid{grid-template-columns:1fr}}
 
+#lk{position:fixed;inset:0;z-index:30;background:rgba(5,10,20,.7);display:flex;align-items:center;justify-content:center;padding:1rem}
+#lk[hidden]{display:none}
+.lkc{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:1rem;padding:1.2rem 1.4rem;max-width:26rem;width:100%;text-align:center;display:flex;flex-direction:column;gap:.7rem;align-items:center}
+.lkc h3{margin:0}.lkc p{margin:0;color:var(--muted2)}
+#lkQ{background:#fff;padding:.5rem;border-radius:.6rem;min-height:2rem}
+#lkQ:empty{display:none}
+#lkU{width:100%;direction:ltr;font:inherit;font-size:.85em;padding:.4rem;border-radius:.5rem;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.lks{color:var(--at)!important;font-weight:700}
+.lkc button{font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:.6rem;padding:.4rem 1.2rem;cursor:pointer}
+body.remote>*:not(#rc){display:none!important}
+#rc{display:flex;flex-direction:column;gap:.9rem;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 28px max(16px,env(safe-area-inset-left));min-height:100vh;background:var(--bg);color:var(--ink);font-family:var(--f-text)}
+.rch{display:flex;justify-content:space-between;align-items:center;font-size:1.05rem}
+#rcS{color:var(--at);font-size:.9rem}
+.rct{margin:0;font-size:1.15rem;font-weight:700}
+.rcn{margin:0;color:var(--muted2);font-size:.95rem;line-height:1.7}
+.rcb{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+#rc button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:.9rem;padding:1.1rem .8rem;font-size:1.15rem;cursor:pointer}
+.rcb button{background:var(--c4);color:#fff;border-color:var(--c4);font-weight:700}
+.rcg{display:flex;flex-direction:column;gap:.55rem;background:var(--card);border:2px solid var(--line);border-radius:1rem;padding:.9rem}
+.rcq{margin:0 0 .2rem;font-weight:700;line-height:1.7}
+.rco.ok{background:#14803d;border-color:#22c55e}.rco.no{background:#a42626;border-color:#ef4444}
+.rco:disabled{opacity:.75}
+.rcr{font-size:.95rem!important;padding:.6rem!important}
+
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:.8rem;
   padding:.6rem max(16px,env(safe-area-inset-right,0px)) calc(.6rem + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
   background:var(--bg);border-top:2px solid var(--line);font-size:max(14px,.62em)}
@@ -257,7 +281,7 @@ p{margin:0}
 <section class="slide" data-n="1" style="--a:var(--c2)"><div class="in">
   <div class="col">
     <p class="eyebrow">درس</p>
-    <h1>الصدق وآفات الكذب</h1>
+    <h1>آفات الكذب</h1>
     <div class="rule"></div>
     <p class="lead muted r">خلق يرفع صاحبه، وآفة تهدم الثقة</p>
   </div>
@@ -320,32 +344,12 @@ p{margin:0}
   </div>
 </div></section>
 
-<!-- 4 سؤال -->
-<section class="slide" data-n="4" style="--a:var(--c4)"><div class="in">
-  <div class="col">
-    <p class="eyebrow">سؤال</p>
-    <p class="q-big" style="font-size:2.7em">هل يكون المؤمن بخيلًا أو جبانًا؟</p>
-    <p class="lead muted r">فكّر.. وجاوب.</p>
-  </div>
-  <svg class="art" viewBox="0 0 300 260" role="img" aria-label="علامة استفهام كبيرة">
-    <circle cx="150" cy="130" r="108" fill="var(--c4)" opacity=".14"/>
-    <g class="bn"><text x="150" y="205" text-anchor="middle" font-size="230" fill="var(--c4)" style="font-weight:800">؟</text></g>
-    <g class="fl"><circle cx="48" cy="56" r="12" fill="var(--c2)"/></g>
-    <g class="fl" style="animation-delay:-1s"><circle cx="258" cy="190" r="16" fill="var(--c3)"/></g>
-    <g class="fl" style="animation-delay:-2s"><circle cx="252" cy="52" r="9" fill="var(--c1)"/></g>
-  </svg>
-  <div class="nt" hidden>
-    <p><span class="t">أقول:</span> قبل ما أقرأ الحديث أسألكم... (أقرأ السؤال).</p>
-    <p><span class="t">أسأل:</span> أترك الطلاب يجاوبون ولا أعلّق على الجواب. ثم أنتقل إلى الشريحة التالية وفيها الحديث.</p>
-  </div>
-</div></section>
-
 <!-- 5 حديث الموطأ -->
 <section class="slide" data-n="5" data-gate="rv5" style="--a:var(--c4)"><div class="in one">
   <div class="col">
     <p class="eyebrow">حديث</p>
-    <h2>من صفات المؤمن</h2>
-    <div class="qgrid cols3"><div class="qc tfq" data-ans="true" data-why="قد يخاف المؤمن أحيانًا."><p class="st-q">أيكون المؤمن جبانًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="وقد يبخل أحيانًا."><p class="st-q">أيكون المؤمن بخيلًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="لا، الكذب لا يليق بالمؤمن أبدًا."><p class="st-q">أيكون المؤمن كذّابًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div></div>
+    <h2>هل يكون المؤمن؟</h2>
+    <div class="qgrid cols3"><div class="qc tfq" data-ans="true" data-why="قد يخاف المؤمن أحيانًا."><p class="st-q">١) أيكون المؤمن جبانًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="وقد يبخل أحيانًا."><p class="st-q">٢) أيكون المؤمن بخيلًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="لا، الكذب لا يليق بالمؤمن أبدًا."><p class="st-q">٣) أيكون المؤمن كذّابًا؟</p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div></div>
     <div class="rv" id="rv5"><div class="col">
       <div class="hd who">
         <p class="tx">قيل لرسول الله ﷺ: أيكون المؤمن جبانًا؟ قال: «نعم»</p>
@@ -512,12 +516,12 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">الآفة الخامسة</p>
     <h2>الكذب في المزاح</h2>
-    <div class="qc mq" data-c="1" data-gate="rv9a"><p class="st-q">أيجوز أن أكذب لأضحك الناس؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">يجوز</button><button type="button" class="tap opt" data-i="1">ما يجوز</button></div><p class="fb" hidden></p></div>
+    <div class="qc mq" data-c="1" data-gate="rv9a"><p class="st-q">٤) أيجوز أن أكذب لأضحك الناس؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">يجوز</button><button type="button" class="tap opt" data-i="1">ما يجوز</button></div><p class="fb" hidden></p></div>
     <div class="rv" id="rv9a"><div class="hd bad">
       <p class="tx">ويلٌ لِلَّذِي يُحَدِّثُ بالحدِيثِ لِيُضْحِكَ بِهِ القوْمَ فيَكَذِبُ ويلٌ لَهُ ويلٌ لَهُ</p>
       <p class="src">رواه أبو داود (٤٩٩٠)، والترمذي (٢٣١٥) وقال: حسن</p>
     </div></div>
-    <div class="qc mq" data-c="0" data-gate="rv9b"><p class="st-q">هل كان النبي ﷺ يمزح مع أصحابه؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">يمزح ولا يقول إلا حقًّا</button><button type="button" class="tap opt" data-i="1">يمزح وقد يكذب أحيانًا</button><button type="button" class="tap opt" data-i="2">لا يمزح أبدًا</button></div><p class="fb" hidden></p></div>
+    <div class="qc mq" data-c="0" data-gate="rv9b"><p class="st-q">٥) هل كان النبي ﷺ يمزح مع أصحابه؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">نعم</button><button type="button" class="tap opt" data-i="1">لا</button></div><p class="fb" hidden></p></div>
     <div class="rv" id="rv9b"><div class="hd">
       <p class="tx">قالوا: يا رسولَ اللهِ، إنَّك تُداعِبُنا! قال: إنِّي لا أقولُ إلَّا حقًّا</p>
       <p class="src">رواه الترمذي (١٩٩٠) وقال: حسن</p>
@@ -595,14 +599,14 @@ p{margin:0}
     <p class="eyebrow">قصة أبي سفيان مع هرقل (٣)</p>
     <h2>سأله فصدق</h2>
     <p class="lead" style="font-size:1.1em">سأله هرقل عدة أسئلة، وأجاب أبو سفيان بالصدق. ومنها:</p>
-    <div class="qc tfq" data-ans="false" data-why="هذا ما أجاب به أبو سفيان." data-gate="rv12a"><p class="st-q"><span class="hq">فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ؟</span></p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div>
+    <div class="qc tfq" data-ans="false" data-why="هذا ما أجاب به أبو سفيان." data-gate="rv12a"><p class="st-q">٦) <span class="hq">فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ؟</span></p><div class="opts"><button type="button" class="tap opt" data-v="true">نعم</button><button type="button" class="tap opt" data-v="false">لا</button></div><p class="fb" hidden></p></div>
     <div class="rv" id="rv12a"><div class="hd"><p class="tx">قُلْتُ: لَا</p></div></div>
-    <div class="qc mq" data-c="0" data-gate="rv12b"><p class="st-q"><span class="hq">قَالَ: مَاذَا يَأْمُرُكُمْ؟</span></p><div class="mopts"><button type="button" class="tap opt" data-i="0">بالصلاة والصدق والعفاف والصلة</button><button type="button" class="tap opt" data-i="1">بالتجارة والسفر</button><button type="button" class="tap opt" data-i="2">بالقتال فقط</button></div><p class="fb" hidden></p></div>
+    <div class="qc mq" data-c="0" data-gate="rv12b"><p class="st-q">٧) <span class="hq">قَالَ: مَاذَا يَأْمُرُكُمْ؟</span></p><div class="mopts"><button type="button" class="tap opt" data-i="0">بالصلاة والصدق والعفاف والصلة</button><button type="button" class="tap opt" data-i="1">بالتجارة والسفر</button><button type="button" class="tap opt" data-i="2">بالقتال فقط</button></div><p class="fb" hidden></p></div>
     <div class="rv" id="rv12b"><div class="hd"><p class="tx">قُلْتُ: … وَيَأْمُرُنَا بِالصَّلَاةِ وَالصِّدْقِ وَالْعَفَافِ وَالصِّلَةِ</p><p class="src">رواه البخاري (٧)</p></div></div>
   </div>
   <svg class="art" viewBox="0 0 300 260" role="img" aria-label="سؤال وجواب">
     <g class="fl"><rect x="20" y="20" width="200" height="74" rx="22" fill="var(--c4)"/><path d="M60 94l-4 24 26-24z" fill="var(--c4)"/><text x="120" y="66" text-anchor="middle" fill="var(--on)" font-size="21">هل كنتم تتهمونه؟</text></g>
-    <g class="fl" style="animation-delay:-1.4s"><rect x="80" y="140" width="200" height="74" rx="22" fill="var(--c1)"/><path d="M240 214l4 24-26-24z" fill="var(--c1)"/><text x="180" y="186" text-anchor="middle" fill="var(--on)" font-size="24">قلت: لا</text></g>
+    <g class="fl" style="animation-delay:-1.4s"><rect x="80" y="140" width="200" height="74" rx="22" fill="var(--c1)"/><path d="M240 214l4 24-26-24z" fill="var(--c1)"/><text x="180" y="186" text-anchor="middle" fill="var(--on)" font-size="21">وماذا يأمركم؟</text></g>
   </svg>
   <div class="nt" hidden>
     <p><span class="t">أقول:</span> سأله هرقل عن نسبه، وعن أتباعه، وهل كانوا يتهمونه بالكذب قبل دعوته، وهل يغدر، وبماذا يأمر. وأبو سفيان في كل ذلك صدق الجواب، وقال عن أمره: «يأمرنا بالصلاة والصدق والعفاف والصلة».</p>
@@ -705,7 +709,7 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">نشاط</p>
     <h2>صحّ أم خطأ؟ <span class="small muted">(١/٣)</span></h2>
-    <div class="qgrid"><div class="qc tfq" data-ans="true" data-why="قال ﷺ: «إنّي لا أقول إلا حقًّا»."><p class="st-q">كان النبي ﷺ يمزح مع أصحابه، لكنه لا يقول في مزاحه إلا حقًّا.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="سُئل ﷺ عن الجبن والبخل فقال: «نعم»، وعن الكذب فقال: «لا»."><p class="st-q">وصف النبي ﷺ المؤمن بأنه قد يكون جبانًا أو بخيلًا، لكنه لا يكون كذّابًا.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="أجاب أبو سفيان: «لا»."><p class="st-q">لما سأل هرقل أبا سفيان: هل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟ أجاب: نعم.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="كان مشركًا يومها."><p class="st-q">كان أبو سفيان مسلمًا يوم سأله هرقل عن النبي ﷺ.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
+    <div class="qgrid"><div class="qc tfq" data-ans="true" data-why="قال ﷺ: «إنّي لا أقول إلا حقًّا»."><p class="st-q">٨) كان النبي ﷺ يمزح مع أصحابه، لكنه لا يقول في مزاحه إلا حقًّا.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="سُئل ﷺ عن الجبن والبخل فقال: «نعم»، وعن الكذب فقال: «لا»."><p class="st-q">٩) وصف النبي ﷺ المؤمن بأنه قد يكون جبانًا أو بخيلًا، لكنه لا يكون كذّابًا.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="أجاب أبو سفيان: «لا»."><p class="st-q">١٠) لما سأل هرقل أبا سفيان: هل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟ أجاب: نعم.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="كان مشركًا يومها."><p class="st-q">١١) كان أبو سفيان مسلمًا يوم سأله هرقل عن النبي ﷺ.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
     <div class="rowbtn"><button type="button" class="tap rs" data-reset="tf">↻ إعادة</button></div>
   </div>
   <div class="nt" hidden>
@@ -718,7 +722,7 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">نشاط</p>
     <h2>صحّ أم خطأ؟ <span class="small muted">(٢/٣)</span></h2>
-    <div class="qgrid"><div class="qc tfq" data-ans="false" data-why="كذبة تجرّ كذبة: نحتاج كذبة أكبر لنغطي على الأولى."><p class="st-q">الكذبة الأولى لا تحتاج بعدها إلى كذبة ثانية.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="جاء ١٠، ثم ٦، ثم ٣، ثم لم يأتِ أحد لما صدق."><p class="st-q">كلما كذب الراعي، قلّ عدد من يأتي من أهل القرية.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="معناه أن الكذبة لا تمتد طويلًا قبل أن تنكشف."><p class="st-q">معنى «حبل الكذب قصير» أن الكذبة تدوم طويلًا قبل أن تنكشف.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="الثقة تضيع بسرعة وترجع ببطء."><p class="st-q">ضاعت ثقة أهل القرية بثلاث كذبات، لكن الراعي احتاج مواقف صدق كثيرة لتعود.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
+    <div class="qgrid"><div class="qc tfq" data-ans="false" data-why="كذبة تجرّ كذبة: نحتاج كذبة أكبر لنغطي على الأولى."><p class="st-q">١٢) الكذبة الأولى لا تحتاج بعدها إلى كذبة ثانية.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="جاء ١٠، ثم ٦، ثم ٣، ثم لم يأتِ أحد لما صدق."><p class="st-q">١٣) كلما كذب الراعي، قلّ عدد من يأتي من أهل القرية.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="معناه أن الكذبة لا تمتد طويلًا قبل أن تنكشف."><p class="st-q">١٤) معنى «حبل الكذب قصير» أن الكذبة تدوم طويلًا قبل أن تنكشف.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="الثقة تضيع بسرعة وترجع ببطء."><p class="st-q">١٥) ضاعت ثقة أهل القرية بثلاث كذبات، لكن الراعي احتاج مواقف صدق كثيرة لتعود.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
     <div class="rowbtn"><button type="button" class="tap rs" data-reset="tf">↻ إعادة</button></div>
   </div>
   <div class="nt" hidden>
@@ -731,7 +735,7 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">نشاط</p>
     <h2>صحّ أم خطأ؟ <span class="small muted">(٣/٣)</span></h2>
-    <div class="qgrid"><div class="qc tfq" data-ans="false" data-why="آية المنافق ثلاث: إذا حدّث كذب، وإذا وعد أخلف، وإذا اؤتمن خان."><p class="st-q">الكذب من علامات المنافق، أما إخلاف الوعد والخيانة فليسا منها.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="الفجور معناه المعصية، ويهدي إلى النار."><p class="st-q">«الفجور» الذي يهدي إليه الكذب معناه الخير والطاعة.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="الصدق يهدي إلى البرّ أي الخير، والبرّ يهدي إلى الجنة."><p class="st-q">«البرّ» الذي يهدي إليه الصدق معناه الخير.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="قال: «لم يكن ليذر الكذب على الناس ويكذب على الله»."><p class="st-q">استنتج هرقل أن من لا يكذب على الناس لا يكذب على الله.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
+    <div class="qgrid"><div class="qc tfq" data-ans="false" data-why="آية المنافق ثلاث: إذا حدّث كذب، وإذا وعد أخلف، وإذا اؤتمن خان."><p class="st-q">١٦) الكذب من علامات المنافق، أما إخلاف الوعد والخيانة فليسا منها.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="false" data-why="الفجور معناه المعصية، ويهدي إلى النار."><p class="st-q">١٧) «الفجور» الذي يهدي إليه الكذب معناه الخير والطاعة.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="الصدق يهدي إلى البرّ أي الخير، والبرّ يهدي إلى الجنة."><p class="st-q">١٨) «البرّ» الذي يهدي إليه الصدق معناه الخير.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div><div class="qc tfq" data-ans="true" data-why="قال: «لم يكن ليذر الكذب على الناس ويكذب على الله»."><p class="st-q">١٩) استنتج هرقل أن من لا يكذب على الناس لا يكذب على الله.</p><div class="opts"><button type="button" class="tap opt" data-v="true">✓ صح</button><button type="button" class="tap opt" data-v="false">✗ خطأ</button></div><p class="fb" hidden></p></div></div>
     <div class="rowbtn"><button type="button" class="tap rs" data-reset="tf">↻ إعادة</button></div>
   </div>
   <div class="nt" hidden>
@@ -744,7 +748,7 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">نشاط</p>
     <h2>وش تسوي لو...؟</h2>
-    <div class="qgrid three"><div class="qc mq" data-c="1"><p class="st-q">سألك المشرف: «تسنّنت ولا لا؟» وأنت ما تسنّنت. وش تسوي؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">أقول: «تسنّنت»</button><button type="button" class="tap opt" data-i="1">أقول: «ما تسنّنت»</button><button type="button" class="tap opt" data-i="2">أغيّر الموضوع</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="2"><p class="st-q">ضربت زميلك وسألك المعلم: «هل ضربته؟» وش تسوي؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">أقول: «ما ضربته»</button><button type="button" class="tap opt" data-i="1">أقول: «هو اللي بدأ»</button><button type="button" class="tap opt" data-i="2">أقول: «ضربته، وأعتذر»</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="2"><p class="st-q">أخطأت وأنت خائف. فالأفضل أن…</p><div class="mopts"><button type="button" class="tap opt" data-i="0">تخترع عذرًا</button><button type="button" class="tap opt" data-i="1">تنكر</button><button type="button" class="tap opt" data-i="2">تصدق وتعتذر</button></div><p class="fb" hidden></p></div></div>
+    <div class="qgrid three"><div class="qc mq" data-c="1"><p class="st-q">٢٠) سألك المشرف: «تسنّنت ولا لا؟» وأنت ما تسنّنت. وش تسوي؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">أقول: «تسنّنت»</button><button type="button" class="tap opt" data-i="1">أقول: «ما تسنّنت»</button><button type="button" class="tap opt" data-i="2">أغيّر الموضوع</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="2"><p class="st-q">٢١) ضربت زميلك وسألك المعلم: «هل ضربته؟» وش تسوي؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">أقول: «ما ضربته»</button><button type="button" class="tap opt" data-i="1">أقول: «هو اللي بدأ»</button><button type="button" class="tap opt" data-i="2">أقول: «ضربته، وأعتذر»</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="2"><p class="st-q">٢٢) أخطأت وأنت خائف. فالأفضل أن…</p><div class="mopts"><button type="button" class="tap opt" data-i="0">تخترع عذرًا</button><button type="button" class="tap opt" data-i="1">تنكر</button><button type="button" class="tap opt" data-i="2">تصدق وتعتذر</button></div><p class="fb" hidden></p></div></div>
   </div>
   <svg class="art" style="max-width:20rem" viewBox="0 0 300 260" role="img" aria-label="شاب يفكر بخيارات">
     <ellipse cx="150" cy="244" rx="110" ry="9" fill="var(--line)"/>
@@ -764,7 +768,7 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">مسابقة</p>
     <h2>اختر الإجابة الصحيحة <span class="small muted">(١/٣)</span></h2>
-    <div class="qgrid three"><div class="qc mq" data-c="0"><p class="st-q">أي ترتيب صحيح لطريق الكذب كما في الحديث؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">كذب ← فجور ← نار</button><button type="button" class="tap opt" data-i="1">كذب ← برّ ← جنة</button><button type="button" class="tap opt" data-i="2">كذب ← فجور ← جنة</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">وش منع أبا سفيان من الكذب على هرقل؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">الخوف من هرقل</button><button type="button" class="tap opt" data-i="1">الحياء من أن يقولوا عنه كذّاب</button><button type="button" class="tap opt" data-i="2">حبّه للنبي ﷺ</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">كم مرة كذب الراعي قبل أن يأتي الذئب فعلًا؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">مرتين</button><button type="button" class="tap opt" data-i="1">ثلاث مرات</button><button type="button" class="tap opt" data-i="2">خمس مرات</button></div><p class="fb" hidden></p></div></div>
+    <div class="qgrid three"><div class="qc mq" data-c="0"><p class="st-q">٢٣) أي ترتيب صحيح لطريق الكذب كما في الحديث؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">كذب ← فجور ← نار</button><button type="button" class="tap opt" data-i="1">كذب ← برّ ← جنة</button><button type="button" class="tap opt" data-i="2">كذب ← فجور ← جنة</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">٢٤) وش منع أبا سفيان من الكذب على هرقل؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">الخوف من هرقل</button><button type="button" class="tap opt" data-i="1">الحياء من أن يقولوا عنه كذّاب</button><button type="button" class="tap opt" data-i="2">حبّه للنبي ﷺ</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">٢٥) كم مرة كذب الراعي قبل أن يأتي الذئب فعلًا؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">مرتين</button><button type="button" class="tap opt" data-i="1">ثلاث مرات</button><button type="button" class="tap opt" data-i="2">خمس مرات</button></div><p class="fb" hidden></p></div></div>
     <div class="rowbtn"><button type="button" class="tap rs" data-reset="mcq">↻ إعادة من البداية</button></div>
   </div>
   <div class="nt" hidden>
@@ -777,7 +781,7 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">مسابقة</p>
     <h2>اختر الإجابة الصحيحة <span class="small muted">(٢/٣)</span></h2>
-    <div class="qgrid three"><div class="qc mq" data-c="0"><p class="st-q">لماذا جعل هرقل أصحاب أبي سفيان خلف ظهره؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">ليكذّبوه إن كذب</button><button type="button" class="tap opt" data-i="1">ليحموه من الناس</button><button type="button" class="tap opt" data-i="2">ليعينوه على الجواب</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">ماذا حصل لما صرخ الراعي بصدق: «الذئب!»؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">جاء أهل القرية فورًا</button><button type="button" class="tap opt" data-i="1">لم يصدّقه أحد</button><button type="button" class="tap opt" data-i="2">ضحكوا وساعدوه</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">في قصة الكذبات الثلاث، ما الذي اضطر الطالب إلى فعله في النهاية؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">الحلف بالله وهو كاذب</button><button type="button" class="tap opt" data-i="1">الاعتذار</button><button type="button" class="tap opt" data-i="2">السكوت</button></div><p class="fb" hidden></p></div></div>
+    <div class="qgrid three"><div class="qc mq" data-c="0"><p class="st-q">٢٦) لماذا جعل هرقل أصحاب أبي سفيان خلف ظهره؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">ليكذّبوه إن كذب</button><button type="button" class="tap opt" data-i="1">ليحموه من الناس</button><button type="button" class="tap opt" data-i="2">ليعينوه على الجواب</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="1"><p class="st-q">٢٧) ماذا حصل لما صرخ الراعي بصدق: «الذئب!»؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">جاء أهل القرية فورًا</button><button type="button" class="tap opt" data-i="1">لم يصدّقه أحد</button><button type="button" class="tap opt" data-i="2">ضحكوا وساعدوه</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">٢٨) في قصة الكذبات الثلاث، ما الذي اضطر الطالب إلى فعله في النهاية؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">الحلف بالله وهو كاذب</button><button type="button" class="tap opt" data-i="1">الاعتذار</button><button type="button" class="tap opt" data-i="2">السكوت</button></div><p class="fb" hidden></p></div></div>
     <div class="rowbtn"><button type="button" class="tap rs" data-reset="mcq">↻ إعادة من البداية</button></div>
   </div>
   <div class="nt" hidden>
@@ -790,7 +794,7 @@ p{margin:0}
   <div class="col">
     <p class="eyebrow">مسابقة</p>
     <h2>اختر الإجابة الصحيحة <span class="small muted">(٣/٣)</span></h2>
-    <div class="qgrid three"><div class="qc mq" data-c="1"><p class="st-q">كم علامة للمنافق ذكرت في الحديث؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">اثنتان</button><button type="button" class="tap opt" data-i="1">ثلاث</button><button type="button" class="tap opt" data-i="2">أربع</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">ما معنى «آية» في قوله ﷺ: «آية المنافق ثلاث»؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">علامة</button><button type="button" class="tap opt" data-i="1">عقوبة</button><button type="button" class="tap opt" data-i="2">اسم</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">كيف يسترجع الراعي ثقة أهل القرية؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">بمواقف صدق كثيرة</button><button type="button" class="tap opt" data-i="1">بكلمة واحدة</button><button type="button" class="tap opt" data-i="2">لا ترجع أبدًا</button></div><p class="fb" hidden></p></div></div>
+    <div class="qgrid three"><div class="qc mq" data-c="1"><p class="st-q">٢٩) كم علامة للمنافق ذكرت في الحديث؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">اثنتان</button><button type="button" class="tap opt" data-i="1">ثلاث</button><button type="button" class="tap opt" data-i="2">أربع</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">٣٠) ما معنى «آية» في قوله ﷺ: «آية المنافق ثلاث»؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">علامة</button><button type="button" class="tap opt" data-i="1">عقوبة</button><button type="button" class="tap opt" data-i="2">اسم</button></div><p class="fb" hidden></p></div><div class="qc mq" data-c="0"><p class="st-q">٣١) كيف يسترجع الراعي ثقة أهل القرية؟</p><div class="mopts"><button type="button" class="tap opt" data-i="0">بمواقف صدق كثيرة</button><button type="button" class="tap opt" data-i="1">بكلمة واحدة</button><button type="button" class="tap opt" data-i="2">لا ترجع أبدًا</button></div><p class="fb" hidden></p></div></div>
     <div class="rowbtn"><button type="button" class="tap rs" data-reset="mcq">↻ إعادة من البداية</button></div>
   </div>
   <div class="nt" hidden>
@@ -861,6 +865,7 @@ p{margin:0}
   <span class="ctl">
     <button type="button" id="bNotes" aria-pressed="false">ملاحظات</button>
     <button type="button" id="bTheme">الوضع النهاري</button>
+    <button type="button" id="bRC">ربط الجوال</button>
     <button type="button" id="bFull">ملء الشاشة</button>
   </span>
 </nav>
@@ -907,7 +912,7 @@ p{margin:0}
   var slides=[].slice.call(document.querySelectorAll('.slide'));
   var np=document.getElementById('np'), cnt=document.getElementById('cnt'), pg=document.getElementById('pg');
   var nf=new Intl.NumberFormat('ar-EG');
-  var si=0, st=0;
+  var si=0, st=0, pub=function(){};
   function steps(i){return slides[i].querySelectorAll('.r');}
   function fromHash(){var m=/^#s(\d+)$/.exec(location.hash);if(m){var n=parseInt(m[1],10)-1;if(n>=0&&n<slides.length){return n;}}return 0;}
   function render(){
@@ -921,6 +926,7 @@ p{margin:0}
     var nt=slides[si].querySelector('.nt');
     np.innerHTML=nt?nt.innerHTML:'';
     try{history.replaceState(null,'','#s'+(si+1));}catch(e){}
+    pub();
   }
   function next(){
     var n=steps(si).length;
@@ -1028,6 +1034,118 @@ p{margin:0}
     else if(k==='n'||k==='N'||k==='ن'){toggleNotes();}
     else if(k==='f'||k==='F'||k==='ف'){full();}
   });
+  /* ===== التحكم من الجوال ===== */
+  var RC=(function(){
+    var mm=/[?&]r=([a-z0-9]{6,20})/.exec(location.search);
+    var me=Math.random().toString(36).slice(2,8),seen={},bc=null,es=null,topic=null,tapList=[],active=false,tm=null;
+    var noBc=location.search.indexOf('nobc')>=0;
+    function send(m){
+      m.f=me;m.i=me+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+      var s=JSON.stringify(m);
+      if(bc){try{bc.postMessage(s);}catch(e){}}
+      try{fetch('https://ntfy.sh/'+topic,{method:'POST',body:s}).catch(function(){});}catch(e){}
+    }
+    function recv(s,cb){var m;try{m=JSON.parse(s);}catch(e){return;}if(!m||m.f===me||seen[m.i]){return;}seen[m.i]=1;cb(m);}
+    function openCh(code,cb,onErr){
+      topic='sidqr-'+code;
+      if(!noBc){try{bc=new BroadcastChannel(topic);bc.onmessage=function(e){recv(e.data,cb);};}catch(e){}}
+      try{
+        es=new EventSource('https://ntfy.sh/'+topic+'/sse');
+        es.onmessage=function(e){try{var d=JSON.parse(e.data);if(d.event==='message'){recv(d.message,cb);}}catch(x){}};
+        es.onerror=function(){if(onErr){onErr();}};
+      }catch(e){if(onErr){onErr();}}
+    }
+    function T(s,n){s=(s||'').replace(/\s+/g,' ').trim();return s.length>n?s.slice(0,n-1)+'…':s;}
+    function snapshot(){
+      var sl=slides[si],items=[];tapList=[];
+      [].forEach.call(sl.querySelectorAll('.tap'),function(b){
+        if(b.closest('.rv:not(.open)')){return;}
+        if(getComputedStyle(b).visibility==='hidden'){return;}
+        var qc=b.closest('.qc'),g='';
+        if(qc){var qq=qc.querySelector('.st-q');g=qq?T(qq.textContent,90):'';}
+        var done=!!(qc&&qc.dataset.done)||b.getAttribute('aria-disabled')==='true';
+        var c=(b.classList.contains('sel-ok')||b.classList.contains('right'))?'ok':(b.classList.contains('sel-no')?'no':'');
+        tapList.push(b);items.push({g:g,l:T(b.textContent,80),d:done?1:0,c:c});
+      });
+      var h=sl.querySelector('h1,h2,.q-big');
+      var m={t:'st',n:si+1,N:slides.length,ti:h?T(h.textContent,60):'',it:items};
+      if(sl.getAttribute('data-id')==='shep'){var nr=document.getElementById('shNar');if(nr){m.nar=T(nr.textContent,220);}}
+      if(JSON.stringify(m).length>3600){delete m.nar;}
+      return m;
+    }
+    function qs(id){return document.getElementById(id);}
+    if(mm){ /* ===== الجوال ===== */
+      document.body.classList.add('remote');
+      var box=document.createElement('div');box.id='rc';
+      box.innerHTML='<div class="rch"><b>التحكم بالعرض</b><span id="rcS">جارٍ الاتصال…</span></div><p id="rcT" class="rct"></p><p id="rcN" class="rcn"></p><div class="rcb"><button type="button" id="rcP">السابق</button><button type="button" id="rcX">التالي</button></div><div id="rcI"></div><button type="button" id="rcR" class="rcr">إعادة الاتصال</button>';
+      document.body.appendChild(box);
+      var got=false,cur=null;
+      var hello=function(){send({t:'hello'});};
+      function draw(m){
+        cur=m;got=true;qs('rcS').textContent='متصل ✓';
+        qs('rcT').textContent='الشريحة '+nf.format(m.n)+' من '+nf.format(m.N)+(m.ti?' — '+m.ti:'');
+        qs('rcN').textContent=m.nar||'';
+        var host=qs('rcI');host.innerHTML='';var lastG=null,wrap=null;
+        m.it.forEach(function(it,k){
+          if(it.g!==lastG||!wrap){lastG=it.g;wrap=document.createElement('div');wrap.className='rcg';
+            if(it.g){var p=document.createElement('p');p.className='rcq';p.textContent=it.g;wrap.appendChild(p);}
+            host.appendChild(wrap);}
+          var b=document.createElement('button');b.type='button';b.className='rco'+(it.c?' '+it.c:'');b.textContent=it.l;
+          if(it.d){b.disabled=true;}
+          b.addEventListener('click',function(){
+            [].forEach.call(wrap.querySelectorAll('button'),function(x){x.disabled=true;});
+            send({t:'tap',k:k,n:m.n});
+          });
+          wrap.appendChild(b);
+        });
+      }
+      openCh(mm[1],function(m){if(m.t==='st'){draw(m);}},function(){if(!got){qs('rcS').textContent='تعذّر الاتصال';}});
+      qs('rcP').addEventListener('click',function(){send({t:'nav',d:-1});});
+      qs('rcX').addEventListener('click',function(){send({t:'nav',d:1});});
+      qs('rcR').addEventListener('click',function(){qs('rcS').textContent='جارٍ الاتصال…';hello();});
+      setTimeout(hello,600);
+      var rt=setInterval(function(){if(got){clearInterval(rt);}else{hello();}},4000);
+      document.addEventListener('visibilitychange',function(){if(!document.hidden){hello();}});
+      return {};
+    }
+    /* ===== الحاسوب ===== */
+    var btn=qs('bRC');
+    var box2=document.createElement('div');box2.id='lk';box2.hidden=true;
+    box2.setAttribute('role','dialog');box2.setAttribute('aria-label','ربط الجوال');
+    box2.innerHTML='<div class="lkc"><h3>التحكم من الجوال</h3><p>افتح هذا الرابط من الجوال، أو صوّر الرمز:</p><div id="lkQ"></div><input id="lkU" readonly><p id="lkS" class="lks">بانتظار الجوال…</p><button type="button" id="lkX">إغلاق</button></div>';
+    document.body.appendChild(box2);
+    var code=null;
+    try{code=sessionStorage.getItem('sidq-rc');}catch(e){}
+    if(!code){code=Math.random().toString(36).slice(2,8)+Math.random().toString(36).slice(2,8);try{sessionStorage.setItem('sidq-rc',code);}catch(e){}}
+    var started=false;
+    function start(){
+      if(started){return;}started=true;
+      openCh(code,function(m){
+        if(m.t==='hello'){qs('lkS').textContent='الجوال متصل ✓';send(snapshot());}
+        else if(m.t==='nav'){qs('lkS').textContent='الجوال متصل ✓';if(m.d>0){next();}else{prev();}}
+        else if(m.t==='tap'){var el=tapList[m.k];if(el&&m.n===si+1&&document.body.contains(el)){el.click();}}
+      },function(){qs('lkS').textContent='تعذّر الاتصال بالخدمة (يعمل من رابط github.io)';});
+      active=true;
+      var ob=new MutationObserver(function(){pubNow();});
+      slides.forEach(function(s){ob.observe(s,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['class','hidden','aria-disabled','inert']});});
+    }
+    function pubNow(){if(!active){return;}clearTimeout(tm);tm=setTimeout(function(){send(snapshot());},280);}
+    var url=location.href.split(/[?#]/)[0]+'?r='+code;
+    btn.addEventListener('click',function(){
+      start();box2.hidden=false;qs('lkU').value=url;
+      var q=qs('lkQ');
+      if(!q.firstChild){
+        var sc=document.createElement('script');
+        sc.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
+        sc.onload=function(){try{new QRCode(q,{text:url,width:176,height:176,colorDark:'#000000',colorLight:'#ffffff'});}catch(e){}};
+        document.head.appendChild(sc);
+      }
+    });
+    qs('lkX').addEventListener('click',function(){box2.hidden=true;});
+    qs('lkU').addEventListener('focus',function(){this.select();});
+    return {pub:pubNow};
+  })();
+  pub=RC.pub||function(){};
   window.addEventListener('hashchange',function(){var n=fromHash();if(n!==si){si=n;st=0;render();}});
 
   /* ===== مشهد الراعي ===== */
